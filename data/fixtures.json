@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28",
+ "generated": "2026-11-29",
  "sources": {
   "sky": {
    "name": "Sky Sports – Football on Sky",
@@ -264,6 +264,18 @@
   "laliga16": {
    "name": "LALIGA – Matchday 16 (UK times)",
    "url": "https://www.laliga.com/en-GB/laliga-easports/results/2026-27/gameweek-16"
+  },
+  "coppait": {
+   "name": "Inter – 2026/27 Coppa Italia round of 16 dates and kick-off times",
+   "url": "https://www.inter.it/en/news/coppa-italia-2026-2027-bracket"
+  },
+  "juvecoppa": {
+   "name": "Juventus – Coppa Italia 2026/27 round of 16 date and time",
+   "url": "https://www.juventus.com/it/news/articoli/coppa-italia-2026-27-data-e-orario-dell-ottavo-di-finale-della-juventus"
+  },
+  "dfbpokal": {
+   "name": "DFB Datencenter – DFB-Pokal 2026/27 round of 16",
+   "url": "https://datencenter.dfb.de/de/competitions/dfb-pokal/seasons/2026-27/matchday/achtelfinale"
   }
  },
  "fixtures": [
@@ -299,83 +311,6 @@
   },
   {
    "date": "2026-11-28",
-   "uk": "01:00",
-   "home": "Columbus Crew",
-   "away": "Inter Miami",
-   "comp": "MLS",
-   "channels": [
-    "Apple TV"
-   ],
-   "source": "mlspo"
-  },
-  {
-   "date": "2026-11-28",
-   "uk": "12:30",
-   "home": "Blackburn Rovers",
-   "away": "Charlton Athletic",
-   "comp": "Championship",
-   "channels": [
-    "Sky Sports"
-   ],
-   "source": "skyefl"
-  },
-  {
-   "date": "2026-11-28",
-   "uk": "12:30",
-   "home": "Lincoln City",
-   "away": "Wolves",
-   "comp": "Championship",
-   "channels": [
-    "Sky Sports"
-   ],
-   "source": "skyefl"
-  },
-  {
-   "date": "2026-11-28",
-   "uk": "12:30",
-   "home": "Preston North End",
-   "away": "Norwich City",
-   "comp": "Championship",
-   "channels": [
-    "Sky Sports"
-   ],
-   "source": "skyefl"
-  },
-  {
-   "date": "2026-11-28",
-   "uk": "12:30",
-   "home": "MK Dons",
-   "away": "Notts County",
-   "comp": "League One",
-   "channels": [
-    "Sky Sports"
-   ],
-   "source": "skyefl"
-  },
-  {
-   "date": "2026-11-28",
-   "uk": "12:30",
-   "home": "Peterborough United",
-   "away": "Cambridge United",
-   "comp": "League One",
-   "channels": [
-    "Sky Sports"
-   ],
-   "source": "skyefl"
-  },
-  {
-   "date": "2026-11-28",
-   "uk": "13:00",
-   "home": "Real Betis",
-   "away": "Rayo Vallecano",
-   "comp": "La Liga",
-   "channels": [
-    "Premier Sports"
-   ],
-   "source": "premier"
-  },
-  {
-   "date": "2026-11-28",
    "uk": "13:00",
    "home": "Samsunspor",
    "away": "Gençlerbirliği",
@@ -391,28 +326,6 @@
   },
   {
    "date": "2026-11-28",
-   "uk": "14:00",
-   "home": "Frosinone",
-   "away": "Parma",
-   "comp": "Serie A",
-   "channels": [
-    "DAZN"
-   ],
-   "source": "daznsa"
-  },
-  {
-   "date": "2026-11-28",
-   "uk": "15:15",
-   "home": "Málaga",
-   "away": "Athletic Bilbao",
-   "comp": "La Liga",
-   "channels": [
-    "Premier Sports"
-   ],
-   "source": "premier"
-  },
-  {
-   "date": "2026-11-28",
    "uk": "16:00",
    "home": "Gaziantep FK",
    "away": "Amedspor",
@@ -425,149 +338,6 @@
    "source": "tff716",
    "round": 13,
    "score": "1-2"
-  },
-  {
-   "date": "2026-11-28",
-   "uk": "17:30",
-   "home": "VfB Stuttgart",
-   "away": "Eintracht Frankfurt",
-   "comp": "Bundesliga",
-   "channels": [
-    "Sky Sports"
-   ],
-   "source": "bl2"
-  },
-  {
-   "date": "2026-11-28",
-   "uk": "17:30",
-   "home": "Elche",
-   "away": "Atlético Madrid",
-   "comp": "La Liga",
-   "channels": [
-    "Premier Sports"
-   ],
-   "source": "premier"
-  },
-  {
-   "date": "2026-11-28",
-   "uk": "17:30",
-   "home": "Charlotte FC",
-   "away": "Chicago Fire",
-   "comp": "MLS",
-   "channels": [
-    "Apple TV"
-   ],
-   "source": "mlspo"
-  },
-  {
-   "date": "2026-11-28",
-   "uk": "17:30",
-   "home": "Ipswich Town",
-   "away": "Aston Villa",
-   "comp": "Premier League",
-   "channels": [
-    "Sky Sports"
-   ],
-   "source": "skypl"
-  },
-  {
-   "date": "2026-11-28",
-   "uk": "17:45",
-   "home": "Motherwell",
-   "away": "Hibernian",
-   "comp": "Scottish Premiership",
-   "channels": [
-    "Premier Sports"
-   ],
-   "source": "k35"
-  },
-  {
-   "date": "2026-11-28",
-   "uk": "19:30",
-   "home": "Houston Dynamo",
-   "away": "San Jose Earthquakes",
-   "comp": "MLS",
-   "channels": [
-    "Apple TV"
-   ],
-   "source": "mlspo"
-  },
-  {
-   "date": "2026-11-28",
-   "uk": "19:45",
-   "home": "Le Havre",
-   "away": "Strasbourg",
-   "comp": "Ligue 1",
-   "channels": [
-    "Ligue 1+"
-   ],
-   "source": "ligue1"
-  },
-  {
-   "date": "2026-11-28",
-   "uk": "19:45",
-   "home": "Le Mans",
-   "away": "Lille",
-   "comp": "Ligue 1",
-   "channels": [
-    "Ligue 1+"
-   ],
-   "source": "ligue1"
-  },
-  {
-   "date": "2026-11-28",
-   "uk": "19:45",
-   "home": "Nice",
-   "away": "Troyes",
-   "comp": "Ligue 1",
-   "channels": [
-    "Ligue 1+"
-   ],
-   "source": "ligue1"
-  },
-  {
-   "date": "2026-11-28",
-   "uk": "19:45",
-   "home": "Paris Saint-Germain",
-   "away": "Lorient",
-   "comp": "Ligue 1",
-   "channels": [
-    "Ligue 1+"
-   ],
-   "source": "ligue1"
-  },
-  {
-   "date": "2026-11-28",
-   "uk": "19:45",
-   "home": "Inter",
-   "away": "Genoa",
-   "comp": "Serie A",
-   "channels": [
-    "DAZN"
-   ],
-   "source": "daznsa"
-  },
-  {
-   "date": "2026-11-28",
-   "uk": "20:00",
-   "home": "Real Madrid",
-   "away": "Alavés",
-   "comp": "La Liga",
-   "channels": [
-    "Disney+"
-   ],
-   "source": "k46"
-  },
-  {
-   "date": "2026-11-28",
-   "uk": "21:30",
-   "home": "Philadelphia Union",
-   "away": "New England Revolution",
-   "comp": "MLS",
-   "channels": [
-    "Apple TV"
-   ],
-   "source": "mlspo"
   },
   {
    "date": "2026-11-29",
@@ -951,6 +721,17 @@
   {
    "date": "2026-12-01",
    "uk": "19:45",
+   "home": "Bayern München",
+   "away": "Hertha BSC",
+   "comp": "DFB-Pokal",
+   "channels": [
+    "Premier Sports"
+   ],
+   "source": "dfbpokal"
+  },
+  {
+   "date": "2026-12-01",
+   "uk": "19:45",
    "home": "Barnsley",
    "away": "Wycombe Wanderers",
    "comp": "League One",
@@ -1061,6 +842,17 @@
   {
    "date": "2026-12-01",
    "uk": "20:00",
+   "home": "Inter",
+   "away": "Genoa",
+   "comp": "Coppa Italia",
+   "channels": [
+    "Premier Sports"
+   ],
+   "source": "coppait"
+  },
+  {
+   "date": "2026-12-01",
+   "uk": "20:00",
    "home": "Reading",
    "away": "Doncaster Rovers",
    "comp": "League One",
@@ -1087,9 +879,9 @@
    "away": "Real Madrid",
    "comp": "La Liga",
    "channels": [
-    "Premier Sports (TBC)"
+    "Premier Sports"
    ],
-   "source": "k47"
+   "source": "premier"
   },
   {
    "date": "2026-12-02",
@@ -1148,6 +940,17 @@
   },
   {
    "date": "2026-12-02",
+   "uk": "20:00",
+   "home": "Como",
+   "away": "Cremonese",
+   "comp": "Coppa Italia",
+   "channels": [
+    "Premier Sports"
+   ],
+   "source": "coppait"
+  },
+  {
+   "date": "2026-12-02",
    "uk": "20:15",
    "home": "AFC Bournemouth",
    "away": "Brighton & Hove Albion",
@@ -1197,9 +1000,20 @@
    "away": "Atlético Madrid",
    "comp": "La Liga",
    "channels": [
-    "Premier Sports (TBC)"
+    "Premier Sports"
    ],
-   "source": "k47"
+   "source": "premier"
+  },
+  {
+   "date": "2026-12-03",
+   "uk": "20:00",
+   "home": "Juventus",
+   "away": "Sassuolo",
+   "comp": "Coppa Italia",
+   "channels": [
+    "Premier Sports"
+   ],
+   "source": "juvecoppa"
   },
   {
    "date": "2026-12-03",
