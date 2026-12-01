@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30",
+ "generated": "2026-12-01",
  "sources": {
   "sky": {
    "name": "Sky Sports – Football on Sky",
@@ -396,18 +396,8 @@
     "TOD (TR)"
    ],
    "source": "tff716",
-   "round": 13, "score": "0-1"
-  },
-  {
-   "date": "2026-11-30",
-   "uk": "17:30",
-   "home": "Lecce",
-   "away": "Atalanta",
-   "comp": "Serie A",
-   "channels": [
-    "DAZN"
-   ],
-   "source": "daznsa"
+   "round": 13,
+   "score": "0-1"
   },
   {
    "date": "2026-11-30",
@@ -421,29 +411,8 @@
     "TOD (TR)"
    ],
    "source": "tff716",
-   "round": 13, "score": "1-1"
-  },
-  {
-   "date": "2026-11-30",
-   "uk": "19:45",
-   "home": "Cagliari",
-   "away": "Milan",
-   "comp": "Serie A",
-   "channels": [
-    "DAZN"
-   ],
-   "source": "daznsa"
-  },
-  {
-   "date": "2026-11-30",
-   "uk": "20:00",
-   "home": "Espanyol",
-   "away": "Getafe",
-   "comp": "La Liga",
-   "channels": [
-    "Premier Sports"
-   ],
-   "source": "premier"
+   "round": 13,
+   "score": "1-1"
   },
   {
    "date": "2026-12-01",
@@ -842,9 +811,9 @@
    "away": "Espanyol",
    "comp": "La Liga",
    "channels": [
-    "Premier Sports (TBC)"
+    "Premier Sports"
    ],
-   "source": "laliga15"
+   "source": "premier"
   },
   {
    "date": "2026-12-05",
@@ -912,9 +881,9 @@
    "away": "Deportivo La Coruña",
    "comp": "La Liga",
    "channels": [
-    "Premier Sports (TBC)"
+    "Premier Sports"
    ],
-   "source": "laliga15"
+   "source": "premier"
   },
   {
    "date": "2026-12-05",
@@ -948,9 +917,9 @@
    "away": "Levante",
    "comp": "La Liga",
    "channels": [
-    "Premier Sports (TBC)"
+    "Premier Sports"
    ],
-   "source": "laliga15"
+   "source": "premier"
   },
   {
    "date": "2026-12-05",
