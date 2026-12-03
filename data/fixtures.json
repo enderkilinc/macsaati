@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02",
+ "generated": "2026-12-03",
  "sources": {
   "sky": {
    "name": "Sky Sports – Football on Sky",
@@ -415,138 +415,6 @@
    "score": "1-1"
   },
   {
-   "date": "2026-12-02",
-   "uk": "18:00",
-   "home": "Real Sociedad",
-   "away": "Real Madrid",
-   "comp": "La Liga",
-   "channels": [
-    "Premier Sports"
-   ],
-   "source": "premier"
-  },
-  {
-   "date": "2026-12-02",
-   "uk": "19:30",
-   "home": "Chelsea",
-   "away": "Crystal Palace",
-   "comp": "Premier League",
-   "channels": [
-    "Sky Sports"
-   ],
-   "source": "pldec"
-  },
-  {
-   "date": "2026-12-02",
-   "uk": "19:30",
-   "home": "Hull City",
-   "away": "Nottingham Forest",
-   "comp": "Premier League",
-   "channels": [
-    "Sky Sports"
-   ],
-   "source": "pldec"
-  },
-  {
-   "date": "2026-12-02",
-   "uk": "19:30",
-   "home": "Liverpool",
-   "away": "Sunderland",
-   "comp": "Premier League",
-   "channels": [
-    "Sky Sports"
-   ],
-   "source": "pldec"
-  },
-  {
-   "date": "2026-12-02",
-   "uk": "19:30",
-   "home": "Manchester City",
-   "away": "Leeds United",
-   "comp": "Premier League",
-   "channels": [
-    "Sky Sports"
-   ],
-   "source": "pldec"
-  },
-  {
-   "date": "2026-12-02",
-   "uk": "19:45",
-   "home": "Dundee",
-   "away": "Celtic",
-   "comp": "Scottish Premiership",
-   "channels": [
-    "Premier Sports"
-   ],
-   "source": "k39"
-  },
-  {
-   "date": "2026-12-02",
-   "uk": "20:00",
-   "home": "Como",
-   "away": "Cremonese",
-   "comp": "Coppa Italia",
-   "channels": [
-    "Premier Sports"
-   ],
-   "source": "coppait"
-  },
-  {
-   "date": "2026-12-02",
-   "uk": "20:15",
-   "home": "AFC Bournemouth",
-   "away": "Brighton & Hove Albion",
-   "comp": "Premier League",
-   "channels": [
-    "Sky Sports"
-   ],
-   "source": "pldec"
-  },
-  {
-   "date": "2026-12-02",
-   "uk": "20:15",
-   "home": "Aston Villa",
-   "away": "Everton",
-   "comp": "Premier League",
-   "channels": [
-    "Sky Sports"
-   ],
-   "source": "pldec"
-  },
-  {
-   "date": "2026-12-02",
-   "uk": "20:15",
-   "home": "Brentford",
-   "away": "Arsenal",
-   "comp": "Premier League",
-   "channels": [
-    "Sky Sports"
-   ],
-   "source": "pldec"
-  },
-  {
-   "date": "2026-12-02",
-   "uk": "20:15",
-   "home": "Newcastle United",
-   "away": "Manchester United",
-   "comp": "Premier League",
-   "channels": [
-    "Sky Sports"
-   ],
-   "source": "pldec"
-  },
-  {
-   "date": "2026-12-02",
-   "uk": "20:30",
-   "home": "Barcelona",
-   "away": "Atlético Madrid",
-   "comp": "La Liga",
-   "channels": [
-    "Premier Sports"
-   ],
-   "source": "premier"
-  },
-  {
    "date": "2026-12-03",
    "uk": "20:00",
    "home": "Juventus",
@@ -802,9 +670,9 @@
    "away": "Real Sociedad",
    "comp": "La Liga",
    "channels": [
-    "Premier Sports (TBC)"
+    "Premier Sports"
    ],
-   "source": "laliga15"
+   "source": "premier"
   },
   {
    "date": "2026-12-05",
@@ -974,9 +842,9 @@
    "away": "Elche",
    "comp": "La Liga",
    "channels": [
-    "Premier Sports (TBC)"
+    "Premier Sports"
    ],
-   "source": "laliga15"
+   "source": "premier"
   },
   {
    "date": "2026-12-06",
@@ -1092,9 +960,20 @@
    "away": "Real Madrid",
    "comp": "La Liga",
    "channels": [
-    "Premier Sports (TBC)"
+    "Premier Sports"
    ],
-   "source": "laliga15"
+   "source": "premier"
+  },
+  {
+   "date": "2026-12-06",
+   "uk": "15:15",
+   "home": "Castellón",
+   "away": "Almería",
+   "comp": "La Liga 2",
+   "channels": [
+    "Premier Sports"
+   ],
+   "source": "premier"
   },
   {
    "date": "2026-12-06",
