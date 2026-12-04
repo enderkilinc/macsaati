@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03",
+ "generated": "2026-12-04",
  "sources": {
   "sky": {
    "name": "Sky Sports – Football on Sky",
@@ -276,6 +276,14 @@
   "dfbpokal": {
    "name": "DFB Datencenter – DFB-Pokal 2026/27 round of 16",
    "url": "https://datencenter.dfb.de/de/competitions/dfb-pokal/seasons/2026-27/matchday/achtelfinale"
+  },
+  "laliga17": {
+   "name": "LALIGA – Matchday 17 (UK times)",
+   "url": "https://www.laliga.com/en-GB/laliga-easports/results/2026-27/gameweek-17"
+  },
+  "jmt32": {
+   "name": "Sky Sports – Jersey Mike's Trophy 2026/27 knockout fixtures (all live on Sky Sports+)",
+   "url": "https://www.skysports.com/football/news/13611078/jersey-mikes-trophy-2026-27-fixtures-schedule-free-match-highlights-for-knockout-stages-of-tournament"
   }
  },
  "fixtures": [
@@ -413,28 +421,6 @@
    "source": "tff716",
    "round": 13,
    "score": "1-1"
-  },
-  {
-   "date": "2026-12-03",
-   "uk": "20:00",
-   "home": "Juventus",
-   "away": "Sassuolo",
-   "comp": "Coppa Italia",
-   "channels": [
-    "Premier Sports"
-   ],
-   "source": "juvecoppa"
-  },
-  {
-   "date": "2026-12-03",
-   "uk": "20:00",
-   "home": "Tottenham Hotspur",
-   "away": "Fulham",
-   "comp": "Premier League",
-   "channels": [
-    "Sky Sports"
-   ],
-   "source": "pldec"
   },
   {
    "date": "2026-12-04",
@@ -1183,6 +1169,83 @@
   },
   {
    "date": "2026-12-08",
+   "uk": "19:00",
+   "home": "Bradford City",
+   "away": "Nottingham Forest U21",
+   "comp": "EFL Trophy",
+   "channels": [
+    "Sky Sports+"
+   ],
+   "source": "jmt32"
+  },
+  {
+   "date": "2026-12-08",
+   "uk": "19:00",
+   "home": "Cambridge United",
+   "away": "Exeter City",
+   "comp": "EFL Trophy",
+   "channels": [
+    "Sky Sports+"
+   ],
+   "source": "jmt32"
+  },
+  {
+   "date": "2026-12-08",
+   "uk": "19:00",
+   "home": "MK Dons",
+   "away": "Chelsea U21",
+   "comp": "EFL Trophy",
+   "channels": [
+    "Sky Sports+"
+   ],
+   "source": "jmt32"
+  },
+  {
+   "date": "2026-12-08",
+   "uk": "19:00",
+   "home": "Oxford United",
+   "away": "Brentford U21",
+   "comp": "EFL Trophy",
+   "channels": [
+    "Sky Sports+"
+   ],
+   "source": "jmt32"
+  },
+  {
+   "date": "2026-12-08",
+   "uk": "19:00",
+   "home": "Stevenage",
+   "away": "Gillingham",
+   "comp": "EFL Trophy",
+   "channels": [
+    "Sky Sports+"
+   ],
+   "source": "jmt32"
+  },
+  {
+   "date": "2026-12-08",
+   "uk": "19:00",
+   "home": "Stockport County",
+   "away": "Port Vale",
+   "comp": "EFL Trophy",
+   "channels": [
+    "Sky Sports+"
+   ],
+   "source": "jmt32"
+  },
+  {
+   "date": "2026-12-08",
+   "uk": "19:00",
+   "home": "Wigan Athletic",
+   "away": "Doncaster Rovers",
+   "comp": "EFL Trophy",
+   "channels": [
+    "Sky Sports+"
+   ],
+   "source": "jmt32"
+  },
+  {
+   "date": "2026-12-08",
    "uk": "19:45",
    "home": "Blackburn Rovers",
    "away": "Norwich City",
@@ -1369,6 +1432,17 @@
     "HBO Max"
    ],
    "source": "ucl"
+  },
+  {
+   "date": "2026-12-09",
+   "uk": "19:00",
+   "home": "Plymouth Argyle",
+   "away": "Peterborough United",
+   "comp": "EFL Trophy",
+   "channels": [
+    "Sky Sports+"
+   ],
+   "source": "jmt32"
   },
   {
    "date": "2026-12-09",
@@ -3025,6 +3099,17 @@
   {
    "date": "2026-12-19",
    "uk": "13:00",
+   "home": "Sevilla",
+   "away": "Racing Santander",
+   "comp": "La Liga",
+   "channels": [
+    "Premier Sports (TBC)"
+   ],
+   "source": "laliga17"
+  },
+  {
+   "date": "2026-12-19",
+   "uk": "13:00",
    "home": "Başakşehir",
    "away": "Erzurumspor FK",
    "comp": "Süper Lig",
@@ -3046,6 +3131,17 @@
     "DAZN"
    ],
    "source": "daznsa"
+  },
+  {
+   "date": "2026-12-19",
+   "uk": "15:15",
+   "home": "Valencia",
+   "away": "Espanyol",
+   "comp": "La Liga",
+   "channels": [
+    "Premier Sports (TBC)"
+   ],
+   "source": "laliga17"
   },
   {
    "date": "2026-12-19",
@@ -3075,6 +3171,17 @@
   {
    "date": "2026-12-19",
    "uk": "17:30",
+   "home": "Osasuna",
+   "away": "Villarreal",
+   "comp": "La Liga",
+   "channels": [
+    "Premier Sports (TBC)"
+   ],
+   "source": "laliga17"
+  },
+  {
+   "date": "2026-12-19",
+   "uk": "17:30",
    "home": "Liverpool",
    "away": "Tottenham Hotspur",
    "comp": "Premier League",
@@ -3093,6 +3200,17 @@
     "DAZN"
    ],
    "source": "daznsa"
+  },
+  {
+   "date": "2026-12-19",
+   "uk": "20:00",
+   "home": "Barcelona",
+   "away": "Real Sociedad",
+   "comp": "La Liga",
+   "channels": [
+    "Disney+"
+   ],
+   "source": "laliga17"
   },
   {
    "date": "2026-12-20",
@@ -3129,6 +3247,17 @@
     "Sky Sports"
    ],
    "source": "k39"
+  },
+  {
+   "date": "2026-12-20",
+   "uk": "13:00",
+   "home": "Rayo Vallecano",
+   "away": "Málaga",
+   "comp": "La Liga",
+   "channels": [
+    "Premier Sports (TBC)"
+   ],
+   "source": "laliga17"
   },
   {
    "date": "2026-12-20",
@@ -3212,6 +3341,17 @@
   },
   {
    "date": "2026-12-20",
+   "uk": "15:15",
+   "home": "Celta Vigo",
+   "away": "Atlético Madrid",
+   "comp": "La Liga",
+   "channels": [
+    "Premier Sports (TBC)"
+   ],
+   "source": "laliga17"
+  },
+  {
+   "date": "2026-12-20",
    "uk": "16:00",
    "home": "Beşiktaş",
    "away": "Çaykur Rizespor",
@@ -3259,6 +3399,17 @@
   },
   {
    "date": "2026-12-20",
+   "uk": "17:30",
+   "home": "Alavés",
+   "away": "Elche",
+   "comp": "La Liga",
+   "channels": [
+    "Premier Sports (TBC)"
+   ],
+   "source": "laliga17"
+  },
+  {
+   "date": "2026-12-20",
    "uk": "18:30",
    "home": "Schalke 04",
    "away": "Borussia Mönchengladbach",
@@ -3280,6 +3431,17 @@
    "source": "daznsa"
   },
   {
+   "date": "2026-12-20",
+   "uk": "20:00",
+   "home": "Deportivo La Coruña",
+   "away": "Real Madrid",
+   "comp": "La Liga",
+   "channels": [
+    "Premier Sports (TBC)"
+   ],
+   "source": "laliga17"
+  },
+  {
    "date": "2026-12-21",
    "uk": "17:00",
    "home": "Trabzonspor",
@@ -3296,6 +3458,17 @@
   {
    "date": "2026-12-21",
    "uk": "20:00",
+   "home": "Athletic Bilbao",
+   "away": "Real Betis",
+   "comp": "La Liga",
+   "channels": [
+    "Premier Sports (TBC)"
+   ],
+   "source": "laliga17"
+  },
+  {
+   "date": "2026-12-21",
+   "uk": "20:00",
    "home": "Chelsea",
    "away": "Aston Villa",
    "comp": "Premier League",
@@ -3303,6 +3476,28 @@
     "Sky Sports"
    ],
    "source": "pldec"
+  },
+  {
+   "date": "2026-12-22",
+   "uk": "19:00",
+   "home": "Notts County",
+   "away": "Blackpool",
+   "comp": "EFL Trophy",
+   "channels": [
+    "Sky Sports+"
+   ],
+   "source": "jmt32"
+  },
+  {
+   "date": "2026-12-22",
+   "uk": "19:00",
+   "home": "Wycombe Wanderers",
+   "away": "Arsenal U21",
+   "comp": "EFL Trophy",
+   "channels": [
+    "Sky Sports+"
+   ],
+   "source": "jmt32"
   },
   {
    "date": "2026-12-26",
@@ -4614,6 +4809,17 @@
     "Sky Sports"
    ],
    "source": "plfest"
+  },
+  {
+   "date": "2027-01-05",
+   "uk": "19:45",
+   "home": "Fleetwood Town",
+   "away": "Sheffield Wednesday",
+   "comp": "EFL Trophy",
+   "channels": [
+    "Sky Sports+"
+   ],
+   "source": "jmt32"
   },
   {
    "date": "2027-01-05",
