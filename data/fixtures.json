@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04",
+ "generated": "2026-12-05",
  "sources": {
   "sky": {
    "name": "Sky Sports – Football on Sky",
@@ -288,141 +288,6 @@
  },
  "fixtures": [
   {
-   "date": "2026-11-27",
-   "uk": "17:00",
-   "home": "Alanyaspor",
-   "away": "Konyaspor",
-   "comp": "Süper Lig",
-   "channels": [
-    "Digiturk Play (UK)",
-    "beIN SPORTS (TR)",
-    "TOD (TR)"
-   ],
-   "source": "tff716",
-   "round": 13,
-   "score": "1-2"
-  },
-  {
-   "date": "2026-11-27",
-   "uk": "17:00",
-   "home": "Çaykur Rizespor",
-   "away": "Kasımpaşa",
-   "comp": "Süper Lig",
-   "channels": [
-    "Digiturk Play (UK)",
-    "beIN SPORTS (TR)",
-    "TOD (TR)"
-   ],
-   "source": "tff716",
-   "round": 13,
-   "score": "3-2"
-  },
-  {
-   "date": "2026-11-28",
-   "uk": "13:00",
-   "home": "Samsunspor",
-   "away": "Gençlerbirliği",
-   "comp": "Süper Lig",
-   "channels": [
-    "Digiturk Play (UK)",
-    "beIN SPORTS (TR)",
-    "TOD (TR)"
-   ],
-   "source": "tff716",
-   "round": 13,
-   "score": "3-1"
-  },
-  {
-   "date": "2026-11-28",
-   "uk": "16:00",
-   "home": "Gaziantep FK",
-   "away": "Amedspor",
-   "comp": "Süper Lig",
-   "channels": [
-    "Digiturk Play (UK)",
-    "beIN SPORTS (TR)",
-    "TOD (TR)"
-   ],
-   "source": "tff716",
-   "round": 13,
-   "score": "1-2"
-  },
-  {
-   "date": "2026-11-29",
-   "uk": "10:30",
-   "home": "Çorum FK",
-   "away": "Kocaelispor",
-   "comp": "Süper Lig",
-   "channels": [
-    "Digiturk Play (UK)",
-    "beIN SPORTS (TR)",
-    "TOD (TR)"
-   ],
-   "source": "tff716",
-   "round": 13,
-   "score": "0-1"
-  },
-  {
-   "date": "2026-11-29",
-   "uk": "13:00",
-   "home": "Eyüpspor",
-   "away": "Başakşehir",
-   "comp": "Süper Lig",
-   "channels": [
-    "Digiturk Play (UK)",
-    "beIN SPORTS (TR)",
-    "TOD (TR)"
-   ],
-   "source": "tff716",
-   "round": 13,
-   "score": "1-5"
-  },
-  {
-   "date": "2026-11-29",
-   "uk": "16:00",
-   "home": "Fenerbahçe",
-   "away": "Erzurumspor FK",
-   "comp": "Süper Lig",
-   "channels": [
-    "Digiturk Play (UK)",
-    "beIN SPORTS (TR)",
-    "TOD (TR)"
-   ],
-   "source": "tff716",
-   "round": 13,
-   "score": "3-0"
-  },
-  {
-   "date": "2026-11-30",
-   "uk": "16:00",
-   "home": "Göztepe",
-   "away": "Trabzonspor",
-   "comp": "Süper Lig",
-   "channels": [
-    "Digiturk Play (UK)",
-    "beIN SPORTS (TR)",
-    "TOD (TR)"
-   ],
-   "source": "tff716",
-   "round": 13,
-   "score": "0-1"
-  },
-  {
-   "date": "2026-11-30",
-   "uk": "18:00",
-   "home": "Beşiktaş",
-   "away": "Galatasaray",
-   "comp": "Süper Lig",
-   "channels": [
-    "Digiturk Play (UK)",
-    "beIN SPORTS (TR)",
-    "TOD (TR)"
-   ],
-   "source": "tff716",
-   "round": 13,
-   "score": "1-1"
-  },
-  {
    "date": "2026-12-04",
    "uk": "17:00",
    "home": "Galatasaray",
@@ -436,74 +301,6 @@
    "source": "tff716",
    "round": 14,
    "score": "3-2"
-  },
-  {
-   "date": "2026-12-04",
-   "uk": "19:30",
-   "home": "Bayern Munich",
-   "away": "SC Paderborn",
-   "comp": "Bundesliga",
-   "channels": [
-    "BBC iPlayer",
-    "BBC Sport website"
-   ],
-   "source": "k49"
-  },
-  {
-   "date": "2026-12-04",
-   "uk": "19:30",
-   "home": "Wimborne Town",
-   "away": "Bradford City",
-   "comp": "FA Cup",
-   "channels": [
-    "TNT Sports",
-    "HBO Max"
-   ],
-   "source": "fa2"
-  },
-  {
-   "date": "2026-12-04",
-   "uk": "19:45",
-   "home": "Toulouse",
-   "away": "Paris Saint-Germain",
-   "comp": "Ligue 1",
-   "channels": [
-    "Ligue 1+"
-   ],
-   "source": "ligue1"
-  },
-  {
-   "date": "2026-12-04",
-   "uk": "19:45",
-   "home": "Bologna",
-   "away": "Roma",
-   "comp": "Serie A",
-   "channels": [
-    "DAZN"
-   ],
-   "source": "daznsa"
-  },
-  {
-   "date": "2026-12-04",
-   "uk": "20:00",
-   "home": "Sheffield United",
-   "away": "West Ham United",
-   "comp": "Championship",
-   "channels": [
-    "Sky Sports"
-   ],
-   "source": "skyefl"
-  },
-  {
-   "date": "2026-12-04",
-   "uk": "20:00",
-   "home": "Alavés",
-   "away": "Espanyol",
-   "comp": "La Liga",
-   "channels": [
-    "Premier Sports"
-   ],
-   "source": "premier"
   },
   {
    "date": "2026-12-05",
@@ -1039,9 +836,9 @@
    "away": "Valencia",
    "comp": "La Liga",
    "channels": [
-    "Premier Sports (TBC)"
+    "Premier Sports"
    ],
-   "source": "laliga15"
+   "source": "premier"
   },
   {
    "date": "2026-12-06",
@@ -1072,9 +869,9 @@
    "away": "Real Betis",
    "comp": "La Liga",
    "channels": [
-    "Premier Sports (TBC)"
+    "Premier Sports"
    ],
-   "source": "laliga15"
+   "source": "premier"
   },
   {
    "date": "2026-12-07",
