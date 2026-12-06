@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05",
+ "generated": "2026-12-06",
  "sources": {
   "sky": {
    "name": "Sky Sports – Football on Sky",
@@ -284,6 +284,10 @@
   "jmt32": {
    "name": "Sky Sports – Jersey Mike's Trophy 2026/27 knockout fixtures (all live on Sky Sports+)",
    "url": "https://www.skysports.com/football/news/13611078/jersey-mikes-trophy-2026-27-fixtures-schedule-free-match-highlights-for-knockout-stages-of-tournament"
+  },
+  "primedec": {
+   "name": "Amazon – Champions League on Prime Video schedule (Barcelona v Man City, 8 Dec)",
+   "url": "https://www.aboutamazon.com/news/entertainment/champions-league-prime-video-how-to-watch-schedule"
   }
  },
  "fixtures": [
@@ -319,62 +323,6 @@
   },
   {
    "date": "2026-12-05",
-   "uk": "12:30",
-   "home": "Bolton Wanderers",
-   "away": "Blackburn Rovers",
-   "comp": "Championship",
-   "channels": [
-    "Sky Sports"
-   ],
-   "source": "skyefl"
-  },
-  {
-   "date": "2026-12-05",
-   "uk": "12:30",
-   "home": "Middlesbrough",
-   "away": "Derby County",
-   "comp": "Championship",
-   "channels": [
-    "Sky Sports"
-   ],
-   "source": "skyefl"
-  },
-  {
-   "date": "2026-12-05",
-   "uk": "12:30",
-   "home": "Watford",
-   "away": "Millwall",
-   "comp": "Championship",
-   "channels": [
-    "Sky Sports"
-   ],
-   "source": "skyefl"
-  },
-  {
-   "date": "2026-12-05",
-   "uk": "12:30",
-   "home": "Chelsea",
-   "away": "Liverpool",
-   "comp": "Premier League",
-   "channels": [
-    "TNT Sports",
-    "HBO Max"
-   ],
-   "source": "pldec"
-  },
-  {
-   "date": "2026-12-05",
-   "uk": "13:00",
-   "home": "Racing Santander",
-   "away": "Deportivo La Coruña",
-   "comp": "La Liga",
-   "channels": [
-    "Premier Sports"
-   ],
-   "source": "premier"
-  },
-  {
-   "date": "2026-12-05",
    "uk": "13:00",
    "home": "Amedspor",
    "away": "Alanyaspor",
@@ -390,28 +338,6 @@
   },
   {
    "date": "2026-12-05",
-   "uk": "14:00",
-   "home": "Monza",
-   "away": "Como",
-   "comp": "Serie A",
-   "channels": [
-    "DAZN"
-   ],
-   "source": "daznsa"
-  },
-  {
-   "date": "2026-12-05",
-   "uk": "15:15",
-   "home": "Rayo Vallecano",
-   "away": "Levante",
-   "comp": "La Liga",
-   "channels": [
-    "Premier Sports"
-   ],
-   "source": "premier"
-  },
-  {
-   "date": "2026-12-05",
    "uk": "16:00",
    "home": "Başakşehir",
    "away": "Fenerbahçe",
@@ -424,153 +350,6 @@
    "source": "tff716",
    "round": 14,
    "score": "2-2"
-  },
-  {
-   "date": "2026-12-05",
-   "uk": "17:15",
-   "home": "Dover Athletic",
-   "away": "Leicester City",
-   "comp": "FA Cup",
-   "channels": [
-    "BBC Two",
-    "BBC iPlayer",
-    "TNT Sports",
-    "HBO Max"
-   ],
-   "source": "fa2"
-  },
-  {
-   "date": "2026-12-05",
-   "uk": "17:30",
-   "home": "Eintracht Frankfurt",
-   "away": "Werder Bremen",
-   "comp": "Bundesliga",
-   "channels": [
-    "Sky Sports"
-   ],
-   "source": "k49"
-  },
-  {
-   "date": "2026-12-05",
-   "uk": "17:30",
-   "home": "Villarreal",
-   "away": "Real Sociedad",
-   "comp": "La Liga",
-   "channels": [
-    "Premier Sports"
-   ],
-   "source": "premier"
-  },
-  {
-   "date": "2026-12-05",
-   "uk": "17:30",
-   "home": "Nottingham Forest",
-   "away": "Brighton & Hove Albion",
-   "comp": "Premier League",
-   "channels": [
-    "Sky Sports"
-   ],
-   "source": "pldec"
-  },
-  {
-   "date": "2026-12-05",
-   "uk": "17:30",
-   "home": "St Mirren",
-   "away": "Hearts",
-   "comp": "Scottish Premiership",
-   "channels": [
-    "Premier Sports"
-   ],
-   "source": "k39"
-  },
-  {
-   "date": "2026-12-05",
-   "uk": "19:45",
-   "home": "Lens",
-   "away": "Le Havre",
-   "comp": "Ligue 1",
-   "channels": [
-    "Ligue 1+"
-   ],
-   "source": "ligue1"
-  },
-  {
-   "date": "2026-12-05",
-   "uk": "19:45",
-   "home": "Monaco",
-   "away": "Angers",
-   "comp": "Ligue 1",
-   "channels": [
-    "Ligue 1+"
-   ],
-   "source": "ligue1"
-  },
-  {
-   "date": "2026-12-05",
-   "uk": "19:45",
-   "home": "Paris FC",
-   "away": "Le Mans",
-   "comp": "Ligue 1",
-   "channels": [
-    "Ligue 1+"
-   ],
-   "source": "ligue1"
-  },
-  {
-   "date": "2026-12-05",
-   "uk": "19:45",
-   "home": "Strasbourg",
-   "away": "Lorient",
-   "comp": "Ligue 1",
-   "channels": [
-    "Ligue 1+"
-   ],
-   "source": "ligue1"
-  },
-  {
-   "date": "2026-12-05",
-   "uk": "19:45",
-   "home": "Napoli",
-   "away": "Lecce",
-   "comp": "Serie A",
-   "channels": [
-    "DAZN"
-   ],
-   "source": "daznsa"
-  },
-  {
-   "date": "2026-12-05",
-   "uk": "20:00",
-   "home": "Barrow",
-   "away": "Kidderminster Harriers",
-   "comp": "FA Cup",
-   "channels": [
-    "TNT Sports",
-    "HBO Max"
-   ],
-   "source": "fa2"
-  },
-  {
-   "date": "2026-12-05",
-   "uk": "20:00",
-   "home": "Barcelona",
-   "away": "Celta Vigo",
-   "comp": "La Liga",
-   "channels": [
-    "Disney+"
-   ],
-   "source": "laliga15"
-  },
-  {
-   "date": "2026-12-05",
-   "uk": "20:00",
-   "home": "Brentford",
-   "away": "Manchester City",
-   "comp": "Premier League",
-   "channels": [
-    "Sky Sports"
-   ],
-   "source": "pldec"
   },
   {
    "date": "2026-12-06",
@@ -953,7 +732,8 @@
    "away": "Feyenoord",
    "comp": "UEFA Champions League",
    "channels": [
-    "TNT Sports or Prime Video (TBC)"
+    "TNT Sports",
+    "HBO Max"
    ],
    "source": "ucl"
   },
@@ -964,7 +744,8 @@
    "away": "Sabah",
    "comp": "UEFA Champions League",
    "channels": [
-    "TNT Sports or Prime Video (TBC)"
+    "TNT Sports",
+    "HBO Max"
    ],
    "source": "ucl"
   },
@@ -1140,7 +921,8 @@
    "away": "Galatasaray",
    "comp": "UEFA Champions League",
    "channels": [
-    "TNT Sports or Prime Video (TBC)"
+    "TNT Sports",
+    "HBO Max"
    ],
    "source": "ucl"
   },
@@ -1151,7 +933,8 @@
    "away": "Paris Saint-Germain",
    "comp": "UEFA Champions League",
    "channels": [
-    "TNT Sports or Prime Video (TBC)"
+    "TNT Sports",
+    "HBO Max"
    ],
    "source": "ucl"
   },
@@ -1162,9 +945,9 @@
    "away": "Manchester City",
    "comp": "UEFA Champions League",
    "channels": [
-    "TNT Sports or Prime Video (TBC)"
+    "Prime Video"
    ],
-   "source": "ucl"
+   "source": "primedec"
   },
   {
    "date": "2026-12-08",
@@ -1173,7 +956,8 @@
    "away": "Slavia Praha",
    "comp": "UEFA Champions League",
    "channels": [
-    "TNT Sports or Prime Video (TBC)"
+    "TNT Sports",
+    "HBO Max"
    ],
    "source": "ucl"
   },
@@ -1184,7 +968,8 @@
    "away": "Leipzig",
    "comp": "UEFA Champions League",
    "channels": [
-    "TNT Sports or Prime Video (TBC)"
+    "TNT Sports",
+    "HBO Max"
    ],
    "source": "ucl"
   },
@@ -1195,7 +980,8 @@
    "away": "Club Brugge",
    "comp": "UEFA Champions League",
    "channels": [
-    "TNT Sports or Prime Video (TBC)"
+    "TNT Sports",
+    "HBO Max"
    ],
    "source": "ucl"
   },
@@ -1206,7 +992,8 @@
    "away": "Sporting CP",
    "comp": "UEFA Champions League",
    "channels": [
-    "TNT Sports or Prime Video (TBC)"
+    "TNT Sports",
+    "HBO Max"
    ],
    "source": "ucl"
   },
