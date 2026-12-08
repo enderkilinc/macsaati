@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07",
+ "generated": "2026-12-08",
  "sources": {
   "sky": {
    "name": "Sky Sports – Football on Sky",
@@ -292,6 +292,10 @@
   "premierlives": {
    "name": "Premier Sports – all live events",
    "url": "https://m.premiersports.com/sports/lives2"
+  },
+  "laliga18": {
+   "name": "LALIGA – Matchday 18 (UK times)",
+   "url": "https://www.laliga.com/en-GB/laliga-easports/results/2026-27/gameweek-18"
   }
  },
  "fixtures": [
@@ -429,62 +433,6 @@
    "source": "tff716",
    "round": 14,
    "score": "1-1"
-  },
-  {
-   "date": "2026-12-07",
-   "uk": "17:30",
-   "home": "Venezia",
-   "away": "Sassuolo",
-   "comp": "Serie A",
-   "channels": [
-    "DAZN"
-   ],
-   "source": "daznsa"
-  },
-  {
-   "date": "2026-12-07",
-   "uk": "19:30",
-   "home": "Guiseley",
-   "away": "Notts County",
-   "comp": "FA Cup",
-   "channels": [
-    "TNT Sports",
-    "HBO Max"
-   ],
-   "source": "fa2"
-  },
-  {
-   "date": "2026-12-07",
-   "uk": "19:45",
-   "home": "Fiorentina",
-   "away": "Cagliari",
-   "comp": "Serie A",
-   "channels": [
-    "DAZN"
-   ],
-   "source": "daznsa"
-  },
-  {
-   "date": "2026-12-07",
-   "uk": "20:00",
-   "home": "Sevilla",
-   "away": "Málaga",
-   "comp": "La Liga",
-   "channels": [
-    "Premier Sports"
-   ],
-   "source": "premierlives"
-  },
-  {
-   "date": "2026-12-07",
-   "uk": "20:00",
-   "home": "Hibernian",
-   "away": "Rangers",
-   "comp": "Scottish Premiership",
-   "channels": [
-    "Sky Sports"
-   ],
-   "source": "k39"
   },
   {
    "date": "2026-12-08",
@@ -795,6 +743,17 @@
   },
   {
    "date": "2026-12-09",
+   "uk": "19:00",
+   "home": "Rayo Vallecano",
+   "away": "Athletic Bilbao",
+   "comp": "La Liga",
+   "channels": [
+    "Premier Sports"
+   ],
+   "source": "premierlives"
+  },
+  {
+   "date": "2026-12-09",
    "uk": "19:45",
    "home": "Derby County",
    "away": "Bristol City",
@@ -836,6 +795,17 @@
     "Sky Sports"
    ],
    "source": "skyefl"
+  },
+  {
+   "date": "2026-12-09",
+   "uk": "20:00",
+   "home": "Castellón",
+   "away": "Eibar",
+   "comp": "La Liga 2",
+   "channels": [
+    "Premier Sports"
+   ],
+   "source": "premierlives"
   },
   {
    "date": "2026-12-09",
@@ -1430,9 +1400,9 @@
    "away": "Sevilla",
    "comp": "La Liga",
    "channels": [
-    "Premier Sports (TBC)"
+    "Premier Sports"
    ],
-   "source": "laliga16"
+   "source": "premierlives"
   },
   {
    "date": "2026-12-12",
@@ -1510,9 +1480,9 @@
    "away": "Alavés",
    "comp": "La Liga",
    "channels": [
-    "Premier Sports (TBC)"
+    "Premier Sports"
    ],
-   "source": "laliga16"
+   "source": "premierlives"
   },
   {
    "date": "2026-12-12",
@@ -1546,9 +1516,9 @@
    "away": "Rayo Vallecano",
    "comp": "La Liga",
    "channels": [
-    "Premier Sports (TBC)"
+    "Premier Sports"
    ],
-   "source": "laliga16"
+   "source": "premierlives"
   },
   {
    "date": "2026-12-12",
@@ -1582,9 +1552,9 @@
    "away": "Barcelona",
    "comp": "La Liga",
    "channels": [
-    "Premier Sports (TBC)"
+    "Premier Sports"
    ],
-   "source": "laliga16"
+   "source": "premierlives"
   },
   {
    "date": "2026-12-12",
@@ -1936,9 +1906,9 @@
    "away": "Osasuna",
    "comp": "La Liga",
    "channels": [
-    "Premier Sports (TBC)"
+    "Premier Sports"
    ],
-   "source": "laliga16"
+   "source": "premierlives"
   },
   {
    "date": "2026-12-14",
@@ -3864,6 +3834,17 @@
   },
   {
    "date": "2027-01-02",
+   "uk": "13:00",
+   "home": "Rayo Vallecano",
+   "away": "Atlético Madrid",
+   "comp": "La Liga",
+   "channels": [
+    "Premier Sports (TBC)"
+   ],
+   "source": "laliga18"
+  },
+  {
+   "date": "2027-01-02",
    "uk": "14:00",
    "home": "Fiorentina",
    "away": "Lazio",
@@ -3886,6 +3867,28 @@
   },
   {
    "date": "2027-01-02",
+   "uk": "15:15",
+   "home": "Levante",
+   "away": "Valencia",
+   "comp": "La Liga",
+   "channels": [
+    "Premier Sports (TBC)"
+   ],
+   "source": "laliga18"
+  },
+  {
+   "date": "2027-01-02",
+   "uk": "17:30",
+   "home": "Real Sociedad",
+   "away": "Osasuna",
+   "comp": "La Liga",
+   "channels": [
+    "Premier Sports (TBC)"
+   ],
+   "source": "laliga18"
+  },
+  {
+   "date": "2027-01-02",
    "uk": "17:30",
    "home": "AFC Bournemouth",
    "away": "Aston Villa",
@@ -3905,6 +3908,17 @@
     "DAZN"
    ],
    "source": "daznsa"
+  },
+  {
+   "date": "2027-01-02",
+   "uk": "20:00",
+   "home": "Espanyol",
+   "away": "Barcelona",
+   "comp": "La Liga",
+   "channels": [
+    "Disney+"
+   ],
+   "source": "laliga18"
   },
   {
    "date": "2027-01-02",
@@ -3985,6 +3999,17 @@
   },
   {
    "date": "2027-01-03",
+   "uk": "13:00",
+   "home": "Villarreal",
+   "away": "Sevilla",
+   "comp": "La Liga",
+   "channels": [
+    "Premier Sports (TBC)"
+   ],
+   "source": "laliga18"
+  },
+  {
+   "date": "2027-01-03",
    "uk": "14:00",
    "home": "Le Mans",
    "away": "Lyon",
@@ -4040,6 +4065,17 @@
   },
   {
    "date": "2027-01-03",
+   "uk": "15:15",
+   "home": "Real Madrid",
+   "away": "Getafe",
+   "comp": "La Liga",
+   "channels": [
+    "Premier Sports (TBC)"
+   ],
+   "source": "laliga18"
+  },
+  {
+   "date": "2027-01-03",
    "uk": "16:15",
    "home": "Lille",
    "away": "Strasbourg",
@@ -4073,6 +4109,28 @@
   },
   {
    "date": "2027-01-03",
+   "uk": "17:30",
+   "home": "Málaga",
+   "away": "Elche",
+   "comp": "La Liga",
+   "channels": [
+    "Premier Sports (TBC)"
+   ],
+   "source": "laliga18"
+  },
+  {
+   "date": "2027-01-03",
+   "uk": "17:30",
+   "home": "Racing Santander",
+   "away": "Athletic Bilbao",
+   "comp": "La Liga",
+   "channels": [
+    "Premier Sports (TBC)"
+   ],
+   "source": "laliga18"
+  },
+  {
+   "date": "2027-01-03",
    "uk": "19:45",
    "home": "Lens",
    "away": "Paris Saint-Germain",
@@ -4092,6 +4150,28 @@
     "DAZN"
    ],
    "source": "daznsa"
+  },
+  {
+   "date": "2027-01-03",
+   "uk": "20:00",
+   "home": "Celta Vigo",
+   "away": "Deportivo La Coruña",
+   "comp": "La Liga",
+   "channels": [
+    "Premier Sports (TBC)"
+   ],
+   "source": "laliga18"
+  },
+  {
+   "date": "2027-01-04",
+   "uk": "20:00",
+   "home": "Real Betis",
+   "away": "Alavés",
+   "comp": "La Liga",
+   "channels": [
+    "Premier Sports (TBC)"
+   ],
+   "source": "laliga18"
   },
   {
    "date": "2027-01-05",
