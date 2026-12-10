@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09",
+ "generated": "2026-12-10",
  "sources": {
   "sky": {
    "name": "Sky Sports – Football on Sky",
@@ -296,6 +296,10 @@
   "laliga18": {
    "name": "LALIGA – Matchday 18 (UK times)",
    "url": "https://www.laliga.com/en-GB/laliga-easports/results/2026-27/gameweek-18"
+  },
+  "spfl51541": {
+   "name": "SPFL – Latest live TV selections (Premiership, late January/early February)",
+   "url": "https://spfl.co.uk/news/latest-live-tv-selections-51541"
   }
  },
  "fixtures": [
@@ -433,191 +437,6 @@
    "source": "tff716",
    "round": 14,
    "score": "1-1"
-  },
-  {
-   "date": "2026-12-09",
-   "uk": "17:45",
-   "home": "Real Betis",
-   "away": "Como",
-   "comp": "UEFA Champions League",
-   "channels": [
-    "TNT Sports",
-    "HBO Max"
-   ],
-   "source": "ucl"
-  },
-  {
-   "date": "2026-12-09",
-   "uk": "17:45",
-   "home": "Slovan Bratislava",
-   "away": "Shakhtar Donetsk",
-   "comp": "UEFA Champions League",
-   "channels": [
-    "TNT Sports",
-    "HBO Max"
-   ],
-   "source": "ucl"
-  },
-  {
-   "date": "2026-12-09",
-   "uk": "19:00",
-   "home": "Plymouth Argyle",
-   "away": "Peterborough United",
-   "comp": "EFL Trophy",
-   "channels": [
-    "Sky Sports+"
-   ],
-   "source": "jmt32"
-  },
-  {
-   "date": "2026-12-09",
-   "uk": "19:00",
-   "home": "Rayo Vallecano",
-   "away": "Athletic Bilbao",
-   "comp": "La Liga",
-   "channels": [
-    "Premier Sports"
-   ],
-   "source": "premierlives"
-  },
-  {
-   "date": "2026-12-09",
-   "uk": "19:45",
-   "home": "Derby County",
-   "away": "Bristol City",
-   "comp": "Championship",
-   "channels": [
-    "Sky Sports+"
-   ],
-   "source": "k40"
-  },
-  {
-   "date": "2026-12-09",
-   "uk": "19:45",
-   "home": "Lincoln City",
-   "away": "Stoke City",
-   "comp": "Championship",
-   "channels": [
-    "Sky Sports+"
-   ],
-   "source": "k40"
-  },
-  {
-   "date": "2026-12-09",
-   "uk": "19:45",
-   "home": "Preston North End",
-   "away": "Portsmouth",
-   "comp": "Championship",
-   "channels": [
-    "Sky Sports+"
-   ],
-   "source": "k40"
-  },
-  {
-   "date": "2026-12-09",
-   "uk": "20:00",
-   "home": "Southampton",
-   "away": "Burnley",
-   "comp": "Championship",
-   "channels": [
-    "Sky Sports"
-   ],
-   "source": "skyefl"
-  },
-  {
-   "date": "2026-12-09",
-   "uk": "20:00",
-   "home": "Castellón",
-   "away": "Eibar",
-   "comp": "La Liga 2",
-   "channels": [
-    "Premier Sports"
-   ],
-   "source": "premierlives"
-  },
-  {
-   "date": "2026-12-09",
-   "uk": "20:00",
-   "home": "Arsenal",
-   "away": "Real Madrid",
-   "comp": "UEFA Champions League",
-   "channels": [
-    "TNT Sports",
-    "HBO Max"
-   ],
-   "source": "ucl"
-  },
-  {
-   "date": "2026-12-09",
-   "uk": "20:00",
-   "home": "Borussia Dortmund",
-   "away": "Inter",
-   "comp": "UEFA Champions League",
-   "channels": [
-    "TNT Sports",
-    "HBO Max"
-   ],
-   "source": "ucl"
-  },
-  {
-   "date": "2026-12-09",
-   "uk": "20:00",
-   "home": "LASK",
-   "away": "Fenerbahçe",
-   "comp": "UEFA Champions League",
-   "channels": [
-    "TNT Sports",
-    "HBO Max"
-   ],
-   "source": "ucl"
-  },
-  {
-   "date": "2026-12-09",
-   "uk": "20:00",
-   "home": "Lens",
-   "away": "Bodø/Glimt",
-   "comp": "UEFA Champions League",
-   "channels": [
-    "TNT Sports",
-    "HBO Max"
-   ],
-   "source": "ucl"
-  },
-  {
-   "date": "2026-12-09",
-   "uk": "20:00",
-   "home": "Liverpool",
-   "away": "Porto",
-   "comp": "UEFA Champions League",
-   "channels": [
-    "TNT Sports",
-    "HBO Max"
-   ],
-   "source": "ucl"
-  },
-  {
-   "date": "2026-12-09",
-   "uk": "20:00",
-   "home": "PSV Eindhoven",
-   "away": "Atlético Madrid",
-   "comp": "UEFA Champions League",
-   "channels": [
-    "TNT Sports",
-    "HBO Max"
-   ],
-   "source": "ucl"
-  },
-  {
-   "date": "2026-12-09",
-   "uk": "20:00",
-   "home": "Stuttgart",
-   "away": "Lille",
-   "comp": "UEFA Champions League",
-   "channels": [
-    "TNT Sports",
-    "HBO Max"
-   ],
-   "source": "ucl"
   },
   {
    "date": "2026-12-10",
@@ -5133,6 +4952,17 @@
   },
   {
    "date": "2027-01-23",
+   "uk": "17:45",
+   "home": "Falkirk",
+   "away": "Hearts",
+   "comp": "Scottish Premiership",
+   "channels": [
+    "Premier Sports"
+   ],
+   "source": "spfl51541"
+  },
+  {
+   "date": "2027-01-23",
    "uk": "19:45",
    "home": "Le Mans",
    "away": "Angers",
@@ -5252,6 +5082,17 @@
     "Prime Video (pay-per-view)"
    ],
    "source": "k54"
+  },
+  {
+   "date": "2027-01-24",
+   "uk": "15:00",
+   "home": "St Mirren",
+   "away": "Celtic",
+   "comp": "Scottish Premiership",
+   "channels": [
+    "Sky Sports"
+   ],
+   "source": "spfl51541"
   },
   {
    "date": "2027-01-24",
@@ -5906,6 +5747,17 @@
    "source": "ligue1"
   },
   {
+   "date": "2027-01-29",
+   "uk": "20:00",
+   "home": "Aberdeen",
+   "away": "Rangers",
+   "comp": "Scottish Premiership",
+   "channels": [
+    "Sky Sports"
+   ],
+   "source": "spfl51541"
+  },
+  {
    "date": "2027-01-30",
    "uk": "12:30",
    "home": "Liverpool",
@@ -5927,6 +5779,17 @@
     "Sky Sports"
    ],
    "source": "pljan"
+  },
+  {
+   "date": "2027-01-30",
+   "uk": "17:45",
+   "home": "Hearts",
+   "away": "St Mirren",
+   "comp": "Scottish Premiership",
+   "channels": [
+    "Premier Sports"
+   ],
+   "source": "spfl51541"
   },
   {
    "date": "2027-01-30",
@@ -6070,6 +5933,17 @@
     "Sky Sports"
    ],
    "source": "pljan"
+  },
+  {
+   "date": "2027-02-03",
+   "uk": "20:00",
+   "home": "Motherwell",
+   "away": "Celtic",
+   "comp": "Scottish Premiership",
+   "channels": [
+    "Sky Sports"
+   ],
+   "source": "spfl51541"
   }
  ]
 }
