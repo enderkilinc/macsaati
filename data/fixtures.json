@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11",
+ "generated": "2026-12-12",
  "sources": {
   "sky": {
    "name": "Sky Sports – Football on Sky",
@@ -302,7 +302,7 @@
    "url": "https://spfl.co.uk/news/latest-live-tv-selections-51541"
   },
   "tffsl": {
-   "name": "TFF – Trendyol Süper Lig 2026-27 fixture list (weeks 17–18)",
+   "name": "TFF – Trendyol Süper Lig 2026-27 fixture list (weeks 17–19)",
    "url": "https://www.tff.org/default.aspx?pageID=198&hafta=17"
   },
   "ligue1pfchac": {
@@ -312,144 +312,17 @@
   "skybayern": {
    "name": "Sky Sports – Bayern Munich: Upcoming on Sky (Bayern v Leverkusen, Wed 13 Jan)",
    "url": "https://www.skysports.com/bayern-munich"
+  },
+  "aa1719": {
+   "name": "TFF – Süper Lig weeks 17–19 programme (via Anadolu Ajansı)",
+   "url": "https://aa.com.tr/tr/spor/trendyol-super-ligde-17-18-ve-19-hafta-programlari-aciklandi/4154708"
+  },
+  "fa3": {
+   "name": "The FA – Emirates FA Cup third round broadcast selections",
+   "url": "https://www.thefa.com/news/2026/dec/11/emiates-fa-cup-third-round-broadcast-selections-20261112"
   }
  },
  "fixtures": [
-  {
-   "date": "2026-12-04",
-   "uk": "17:00",
-   "home": "Galatasaray",
-   "away": "Çaykur Rizespor",
-   "comp": "Süper Lig",
-   "channels": [
-    "Digiturk Play (UK)",
-    "beIN SPORTS (TR)",
-    "TOD (TR)"
-   ],
-   "source": "tff716",
-   "round": 14,
-   "score": "3-2"
-  },
-  {
-   "date": "2026-12-05",
-   "uk": "10:30",
-   "home": "Konyaspor",
-   "away": "Gaziantep FK",
-   "comp": "Süper Lig",
-   "channels": [
-    "Digiturk Play (UK)",
-    "beIN SPORTS (TR)",
-    "TOD (TR)"
-   ],
-   "source": "tff716",
-   "round": 14,
-   "score": "2-0"
-  },
-  {
-   "date": "2026-12-05",
-   "uk": "13:00",
-   "home": "Amedspor",
-   "away": "Alanyaspor",
-   "comp": "Süper Lig",
-   "channels": [
-    "Digiturk Play (UK)",
-    "beIN SPORTS (TR)",
-    "TOD (TR)"
-   ],
-   "source": "tff716",
-   "round": 14,
-   "score": "1-1"
-  },
-  {
-   "date": "2026-12-05",
-   "uk": "16:00",
-   "home": "Başakşehir",
-   "away": "Fenerbahçe",
-   "comp": "Süper Lig",
-   "channels": [
-    "Digiturk Play (UK)",
-    "beIN SPORTS (TR)",
-    "TOD (TR)"
-   ],
-   "source": "tff716",
-   "round": 14,
-   "score": "2-2"
-  },
-  {
-   "date": "2026-12-06",
-   "uk": "10:30",
-   "home": "Erzurumspor FK",
-   "away": "Kocaelispor",
-   "comp": "Süper Lig",
-   "channels": [
-    "Digiturk Play (UK)",
-    "beIN SPORTS (TR)",
-    "TOD (TR)"
-   ],
-   "source": "tff716",
-   "round": 14,
-   "score": "2-2"
-  },
-  {
-   "date": "2026-12-06",
-   "uk": "13:00",
-   "home": "Beşiktaş",
-   "away": "Samsunspor",
-   "comp": "Süper Lig",
-   "channels": [
-    "Digiturk Play (UK)",
-    "beIN SPORTS (TR)",
-    "TOD (TR)"
-   ],
-   "source": "tff716",
-   "round": 14,
-   "score": "6-2"
-  },
-  {
-   "date": "2026-12-06",
-   "uk": "13:00",
-   "home": "Gençlerbirliği",
-   "away": "Eyüpspor",
-   "comp": "Süper Lig",
-   "channels": [
-    "Digiturk Play (UK)",
-    "beIN SPORTS (TR)",
-    "TOD (TR)"
-   ],
-   "source": "tff716",
-   "round": 14,
-   "score": "0-0"
-  },
-  {
-   "date": "2026-12-06",
-   "uk": "16:00",
-   "home": "Trabzonspor",
-   "away": "Çorum FK",
-   "comp": "Süper Lig",
-   "channels": [
-    "Digiturk Play (UK)",
-    "beIN SPORTS (TR)",
-    "TOD (TR)"
-   ],
-   "source": "tff716",
-   "round": 14,
-   "score": "3-0"
-  },
-  {
-   "date": "2026-12-07",
-   "uk": "17:00",
-   "home": "Kasımpaşa",
-   "away": "Göztepe",
-   "comp": "Süper Lig",
-   "channels": [
-    "Digiturk Play (UK)",
-    "beIN SPORTS (TR)",
-    "TOD (TR)"
-   ],
-   "source": "tff716",
-   "round": 14,
-   "score": "1-1"
-  },
   {
    "date": "2026-12-11",
    "uk": "17:00",
@@ -464,62 +337,6 @@
    "source": "tff716",
    "round": 15,
    "score": "0-4"
-  },
-  {
-   "date": "2026-12-11",
-   "uk": "19:30",
-   "home": "Hamburger SV",
-   "away": "Schalke 04",
-   "comp": "Bundesliga",
-   "channels": [
-    "BBC iPlayer",
-    "BBC Sport website"
-   ],
-   "source": "k50"
-  },
-  {
-   "date": "2026-12-11",
-   "uk": "19:45",
-   "home": "Auxerre",
-   "away": "Toulouse",
-   "comp": "Ligue 1",
-   "channels": [
-    "Ligue 1+"
-   ],
-   "source": "ligue1"
-  },
-  {
-   "date": "2026-12-11",
-   "uk": "19:45",
-   "home": "Udinese",
-   "away": "Frosinone",
-   "comp": "Serie A",
-   "channels": [
-    "DAZN"
-   ],
-   "source": "daznsa"
-  },
-  {
-   "date": "2026-12-11",
-   "uk": "20:00",
-   "home": "Bolton Wanderers",
-   "away": "Wrexham",
-   "comp": "Championship",
-   "channels": [
-    "Sky Sports"
-   ],
-   "source": "skyefl"
-  },
-  {
-   "date": "2026-12-11",
-   "uk": "20:00",
-   "home": "Elche",
-   "away": "Sevilla",
-   "comp": "La Liga",
-   "channels": [
-    "Premier Sports"
-   ],
-   "source": "premierlives"
   },
   {
    "date": "2026-12-12",
@@ -893,14 +710,25 @@
   },
   {
    "date": "2026-12-13",
+   "uk": "15:10",
+   "home": "Granada",
+   "away": "Girona",
+   "comp": "La Liga 2",
+   "channels": [
+    "Premier Sports"
+   ],
+   "source": "premier"
+  },
+  {
+   "date": "2026-12-13",
    "uk": "15:15",
    "home": "Deportivo La Coruña",
    "away": "Athletic Bilbao",
    "comp": "La Liga",
    "channels": [
-    "Premier Sports (TBC)"
+    "Premier Sports"
    ],
-   "source": "laliga16"
+   "source": "premier"
   },
   {
    "date": "2026-12-13",
@@ -967,9 +795,9 @@
    "away": "Getafe",
    "comp": "La Liga",
    "channels": [
-    "Premier Sports (TBC)"
+    "Premier Sports"
    ],
-   "source": "laliga16"
+   "source": "premier"
   },
   {
    "date": "2026-12-13",
@@ -1838,6 +1666,17 @@
    "uk": "17:30",
    "home": "Alavés",
    "away": "Elche",
+   "comp": "La Liga",
+   "channels": [
+    "Premier Sports (TBC)"
+   ],
+   "source": "laliga17"
+  },
+  {
+   "date": "2026-12-20",
+   "uk": "17:30",
+   "home": "Getafe",
+   "away": "Levante",
    "comp": "La Liga",
    "channels": [
     "Premier Sports (TBC)"
@@ -3601,6 +3440,18 @@
   },
   {
    "date": "2027-01-08",
+   "uk": "19:45",
+   "home": "Bradford City",
+   "away": "Arsenal",
+   "comp": "FA Cup",
+   "channels": [
+    "TNT Sports",
+    "HBO Max"
+   ],
+   "source": "fa3"
+  },
+  {
+   "date": "2027-01-08",
    "uk": "20:00",
    "home": "Burton Albion",
    "away": "Blackpool",
@@ -3609,6 +3460,18 @@
     "Sky Sports"
    ],
    "source": "skyefl"
+  },
+  {
+   "date": "2027-01-09",
+   "uk": "12:15",
+   "home": "Sunderland",
+   "away": "Middlesbrough",
+   "comp": "FA Cup",
+   "channels": [
+    "TNT Sports",
+    "HBO Max"
+   ],
+   "source": "fa3"
   },
   {
    "date": "2027-01-09",
@@ -3645,6 +3508,20 @@
   },
   {
    "date": "2027-01-09",
+   "uk": "17:15",
+   "home": "Nottingham Forest",
+   "away": "Liverpool",
+   "comp": "FA Cup",
+   "channels": [
+    "BBC One",
+    "BBC iPlayer",
+    "TNT Sports",
+    "HBO Max"
+   ],
+   "source": "fa3"
+  },
+  {
+   "date": "2027-01-09",
    "uk": "17:30",
    "home": "Borussia Mönchengladbach",
    "away": "Bayern Munich",
@@ -3677,6 +3554,18 @@
    "source": "daznsa"
   },
   {
+   "date": "2027-01-09",
+   "uk": "20:00",
+   "home": "Exeter City",
+   "away": "Manchester City",
+   "comp": "FA Cup",
+   "channels": [
+    "TNT Sports",
+    "HBO Max"
+   ],
+   "source": "fa3"
+  },
+  {
    "date": "2027-01-10",
    "uk": "11:30",
    "home": "Como",
@@ -3686,6 +3575,32 @@
     "DAZN"
    ],
    "source": "daznsa"
+  },
+  {
+   "date": "2027-01-10",
+   "uk": "12:00",
+   "home": "Coventry City",
+   "away": "Barrow",
+   "comp": "FA Cup",
+   "channels": [
+    "TNT Sports",
+    "HBO Max"
+   ],
+   "source": "fa3"
+  },
+  {
+   "date": "2027-01-10",
+   "uk": "13:30",
+   "home": "Mansfield Town",
+   "away": "Tottenham Hotspur",
+   "comp": "FA Cup",
+   "channels": [
+    "BBC One",
+    "BBC iPlayer",
+    "TNT Sports",
+    "HBO Max"
+   ],
+   "source": "fa3"
   },
   {
    "date": "2027-01-10",
@@ -3733,6 +3648,18 @@
   },
   {
    "date": "2027-01-10",
+   "uk": "16:30",
+   "home": "Chelsea",
+   "away": "Manchester United",
+   "comp": "FA Cup",
+   "channels": [
+    "TNT Sports",
+    "HBO Max"
+   ],
+   "source": "fa3"
+  },
+  {
+   "date": "2027-01-10",
    "uk": "17:00",
    "home": "Torino",
    "away": "Atalanta",
@@ -3763,6 +3690,18 @@
     "DAZN"
    ],
    "source": "daznsa"
+  },
+  {
+   "date": "2027-01-11",
+   "uk": "19:30",
+   "home": "Blackburn Rovers",
+   "away": "Newcastle United",
+   "comp": "FA Cup",
+   "channels": [
+    "TNT Sports",
+    "HBO Max"
+   ],
+   "source": "fa3"
   },
   {
    "date": "2027-01-11",
@@ -5801,6 +5740,20 @@
   },
   {
    "date": "2027-01-29",
+   "uk": "17:00",
+   "home": "Amedspor",
+   "away": "Kocaelispor",
+   "comp": "Süper Lig",
+   "channels": [
+    "Digiturk Play (UK)",
+    "beIN SPORTS (TR)",
+    "TOD (TR)"
+   ],
+   "source": "aa1719",
+   "round": 19
+  },
+  {
+   "date": "2027-01-29",
    "uk": "19:45",
    "home": "Brest",
    "away": "Strasbourg",
@@ -5831,6 +5784,20 @@
     "Sky Sports"
    ],
    "source": "spfl51541"
+  },
+  {
+   "date": "2027-01-30",
+   "uk": "10:30",
+   "home": "Kasımpaşa",
+   "away": "Çorum FK",
+   "comp": "Süper Lig",
+   "channels": [
+    "Digiturk Play (UK)",
+    "beIN SPORTS (TR)",
+    "TOD (TR)"
+   ],
+   "source": "aa1719",
+   "round": 19
   },
   {
    "date": "2027-01-30",
@@ -5901,6 +5868,34 @@
   },
   {
    "date": "2027-01-30",
+   "uk": "13:00",
+   "home": "Gençlerbirliği",
+   "away": "Göztepe",
+   "comp": "Süper Lig",
+   "channels": [
+    "Digiturk Play (UK)",
+    "beIN SPORTS (TR)",
+    "TOD (TR)"
+   ],
+   "source": "aa1719",
+   "round": 19
+  },
+  {
+   "date": "2027-01-30",
+   "uk": "16:00",
+   "home": "Başakşehir",
+   "away": "Trabzonspor",
+   "comp": "Süper Lig",
+   "channels": [
+    "Digiturk Play (UK)",
+    "beIN SPORTS (TR)",
+    "TOD (TR)"
+   ],
+   "source": "aa1719",
+   "round": 19
+  },
+  {
+   "date": "2027-01-30",
    "uk": "17:30",
    "home": "Chelsea",
    "away": "Nottingham Forest",
@@ -5967,6 +5962,20 @@
   },
   {
    "date": "2027-01-31",
+   "uk": "10:30",
+   "home": "Gaziantep FK",
+   "away": "Eyüpspor",
+   "comp": "Süper Lig",
+   "channels": [
+    "Digiturk Play (UK)",
+    "beIN SPORTS (TR)",
+    "TOD (TR)"
+   ],
+   "source": "aa1719",
+   "round": 19
+  },
+  {
+   "date": "2027-01-31",
    "uk": "12:00",
    "home": "Norwich City",
    "away": "Bristol City",
@@ -5975,6 +5984,34 @@
     "Sky Sports"
    ],
    "source": "sky"
+  },
+  {
+   "date": "2027-01-31",
+   "uk": "13:00",
+   "home": "Konyaspor",
+   "away": "Fenerbahçe",
+   "comp": "Süper Lig",
+   "channels": [
+    "Digiturk Play (UK)",
+    "beIN SPORTS (TR)",
+    "TOD (TR)"
+   ],
+   "source": "aa1719",
+   "round": 19
+  },
+  {
+   "date": "2027-01-31",
+   "uk": "13:00",
+   "home": "Samsunspor",
+   "away": "Çaykur Rizespor",
+   "comp": "Süper Lig",
+   "channels": [
+    "Digiturk Play (UK)",
+    "beIN SPORTS (TR)",
+    "TOD (TR)"
+   ],
+   "source": "aa1719",
+   "round": 19
   },
   {
    "date": "2027-01-31",
@@ -6033,6 +6070,20 @@
   },
   {
    "date": "2027-01-31",
+   "uk": "16:00",
+   "home": "Galatasaray",
+   "away": "Erzurumspor FK",
+   "comp": "Süper Lig",
+   "channels": [
+    "Digiturk Play (UK)",
+    "beIN SPORTS (TR)",
+    "TOD (TR)"
+   ],
+   "source": "aa1719",
+   "round": 19
+  },
+  {
+   "date": "2027-01-31",
    "uk": "16:15",
    "home": "Marseille",
    "away": "Troyes",
@@ -6063,6 +6114,20 @@
     "Ligue 1+"
    ],
    "source": "ligue1"
+  },
+  {
+   "date": "2027-02-01",
+   "uk": "17:00",
+   "home": "Beşiktaş",
+   "away": "Alanyaspor",
+   "comp": "Süper Lig",
+   "channels": [
+    "Digiturk Play (UK)",
+    "beIN SPORTS (TR)",
+    "TOD (TR)"
+   ],
+   "source": "aa1719",
+   "round": 19
   },
   {
    "date": "2027-02-01",
