@@ -350,7 +350,8 @@
     "TOD (TR)"
    ],
    "source": "tff716",
-   "round": 15
+   "round": 15,
+   "score": "0-1"
   },
   {
    "date": "2026-12-12",
@@ -430,7 +431,8 @@
     "TOD (TR)"
    ],
    "source": "tff716",
-   "round": 15
+   "round": 15,
+   "score": "1-2"
   },
   {
    "date": "2026-12-12",
@@ -466,7 +468,8 @@
     "TOD (TR)"
    ],
    "source": "tff716",
-   "round": 15
+   "round": 15,
+   "score": "0-4"
   },
   {
    "date": "2026-12-12",
