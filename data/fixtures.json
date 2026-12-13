@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12",
+ "generated": "2026-12-13",
  "sources": {
   "sky": {
    "name": "Sky Sports – Football on Sky",
@@ -355,72 +355,6 @@
   },
   {
    "date": "2026-12-12",
-   "uk": "12:30",
-   "home": "Preston North End",
-   "away": "Middlesbrough",
-   "comp": "Championship",
-   "channels": [
-    "Sky Sports+"
-   ],
-   "source": "sky"
-  },
-  {
-   "date": "2026-12-12",
-   "uk": "12:30",
-   "home": "QPR",
-   "away": "Watford",
-   "comp": "Championship",
-   "channels": [
-    "Sky Sports+"
-   ],
-   "source": "sky"
-  },
-  {
-   "date": "2026-12-12",
-   "uk": "12:30",
-   "home": "Stoke City",
-   "away": "West Brom",
-   "comp": "Championship",
-   "channels": [
-    "Sky Sports"
-   ],
-   "source": "skyefl"
-  },
-  {
-   "date": "2026-12-12",
-   "uk": "12:30",
-   "home": "Burton Albion",
-   "away": "Reading",
-   "comp": "League One",
-   "channels": [
-    "Sky Sports+"
-   ],
-   "source": "sky"
-  },
-  {
-   "date": "2026-12-12",
-   "uk": "12:30",
-   "home": "Stevenage",
-   "away": "Stockport County",
-   "comp": "League One",
-   "channels": [
-    "Sky Sports+"
-   ],
-   "source": "sky"
-  },
-  {
-   "date": "2026-12-12",
-   "uk": "13:00",
-   "home": "Levante",
-   "away": "Alavés",
-   "comp": "La Liga",
-   "channels": [
-    "Premier Sports"
-   ],
-   "source": "premierlives"
-  },
-  {
-   "date": "2026-12-12",
    "uk": "13:00",
    "home": "Alanyaspor",
    "away": "Samsunspor",
@@ -436,28 +370,6 @@
   },
   {
    "date": "2026-12-12",
-   "uk": "14:00",
-   "home": "Cagliari",
-   "away": "Venezia",
-   "comp": "Serie A",
-   "channels": [
-    "DAZN"
-   ],
-   "source": "daznsa"
-  },
-  {
-   "date": "2026-12-12",
-   "uk": "15:15",
-   "home": "Villarreal",
-   "away": "Rayo Vallecano",
-   "comp": "La Liga",
-   "channels": [
-    "Premier Sports"
-   ],
-   "source": "premierlives"
-  },
-  {
-   "date": "2026-12-12",
    "uk": "16:00",
    "home": "Eyüpspor",
    "away": "Galatasaray",
@@ -470,105 +382,6 @@
    "source": "tff716",
    "round": 15,
    "score": "0-4"
-  },
-  {
-   "date": "2026-12-12",
-   "uk": "17:30",
-   "home": "Borussia Mönchengladbach",
-   "away": "Eintracht Frankfurt",
-   "comp": "Bundesliga",
-   "channels": [
-    "Sky Sports"
-   ],
-   "source": "k50"
-  },
-  {
-   "date": "2026-12-12",
-   "uk": "17:30",
-   "home": "Málaga",
-   "away": "Barcelona",
-   "comp": "La Liga",
-   "channels": [
-    "Premier Sports"
-   ],
-   "source": "premierlives"
-  },
-  {
-   "date": "2026-12-12",
-   "uk": "17:30",
-   "home": "Manchester City",
-   "away": "Chelsea",
-   "comp": "Premier League",
-   "channels": [
-    "Sky Sports"
-   ],
-   "source": "pldec"
-  },
-  {
-   "date": "2026-12-12",
-   "uk": "19:45",
-   "home": "Angers",
-   "away": "Strasbourg",
-   "comp": "Ligue 1",
-   "channels": [
-    "Ligue 1+"
-   ],
-   "source": "ligue1"
-  },
-  {
-   "date": "2026-12-12",
-   "uk": "19:45",
-   "home": "Brest",
-   "away": "Troyes",
-   "comp": "Ligue 1",
-   "channels": [
-    "Ligue 1+"
-   ],
-   "source": "ligue1"
-  },
-  {
-   "date": "2026-12-12",
-   "uk": "19:45",
-   "home": "Le Havre",
-   "away": "Le Mans",
-   "comp": "Ligue 1",
-   "channels": [
-    "Ligue 1+"
-   ],
-   "source": "ligue1"
-  },
-  {
-   "date": "2026-12-12",
-   "uk": "19:45",
-   "home": "Nice",
-   "away": "Lens",
-   "comp": "Ligue 1",
-   "channels": [
-    "Ligue 1+"
-   ],
-   "source": "ligue1"
-  },
-  {
-   "date": "2026-12-12",
-   "uk": "19:45",
-   "home": "Como",
-   "away": "Bologna",
-   "comp": "Serie A",
-   "channels": [
-    "DAZN"
-   ],
-   "source": "daznsa"
-  },
-  {
-   "date": "2026-12-12",
-   "uk": "20:00",
-   "home": "Real Betis",
-   "away": "Racing Santander",
-   "comp": "La Liga",
-   "channels": [
-    "Disney+"
-   ],
-   "source": "laliga16"
   },
   {
    "date": "2026-12-13",
@@ -901,9 +714,9 @@
    "away": "Celta Vigo",
    "comp": "La Liga",
    "channels": [
-    "Premier Sports (TBC)"
+    "Premier Sports"
    ],
-   "source": "laliga16"
+   "source": "premier"
   },
   {
    "date": "2026-12-14",
