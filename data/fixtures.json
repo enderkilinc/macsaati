@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13",
+ "generated": "2026-12-14",
  "sources": {
   "sky": {
    "name": "Sky Sports – Football on Sky",
@@ -400,28 +400,6 @@
   },
   {
    "date": "2026-12-13",
-   "uk": "11:30",
-   "home": "Lazio",
-   "away": "Roma",
-   "comp": "Serie A",
-   "channels": [
-    "DAZN"
-   ],
-   "source": "daznsa"
-  },
-  {
-   "date": "2026-12-13",
-   "uk": "13:00",
-   "home": "Atlético Madrid",
-   "away": "Valencia",
-   "comp": "La Liga",
-   "channels": [
-    "Premier Sports"
-   ],
-   "source": "premier"
-  },
-  {
-   "date": "2026-12-13",
    "uk": "13:00",
    "home": "Göztepe",
    "away": "Konyaspor",
@@ -452,105 +430,6 @@
   },
   {
    "date": "2026-12-13",
-   "uk": "14:00",
-   "home": "Lorient",
-   "away": "Lille",
-   "comp": "Ligue 1",
-   "channels": [
-    "Ligue 1+"
-   ],
-   "source": "ligue1"
-  },
-  {
-   "date": "2026-12-13",
-   "uk": "14:00",
-   "home": "Arsenal",
-   "away": "AFC Bournemouth",
-   "comp": "Premier League",
-   "channels": [
-    "Sky Sports"
-   ],
-   "source": "pldec"
-  },
-  {
-   "date": "2026-12-13",
-   "uk": "14:00",
-   "home": "Brighton & Hove Albion",
-   "away": "Everton",
-   "comp": "Premier League",
-   "channels": [
-    "Sky Sports"
-   ],
-   "source": "pldec"
-  },
-  {
-   "date": "2026-12-13",
-   "uk": "14:00",
-   "home": "Sunderland",
-   "away": "Nottingham Forest",
-   "comp": "Premier League",
-   "channels": [
-    "Sky Sports"
-   ],
-   "source": "pldec"
-  },
-  {
-   "date": "2026-12-13",
-   "uk": "14:00",
-   "home": "Inter",
-   "away": "Torino",
-   "comp": "Serie A",
-   "channels": [
-    "DAZN"
-   ],
-   "source": "daznsa"
-  },
-  {
-   "date": "2026-12-13",
-   "uk": "14:30",
-   "home": "Mainz 05",
-   "away": "SC Freiburg",
-   "comp": "Bundesliga",
-   "channels": [
-    "Prime Video (pay-per-view)"
-   ],
-   "source": "k50"
-  },
-  {
-   "date": "2026-12-13",
-   "uk": "15:00",
-   "home": "Hibernian",
-   "away": "Rangers",
-   "comp": "Scottish League Cup",
-   "channels": [
-    "Premier Sports"
-   ],
-   "source": "spflfinal"
-  },
-  {
-   "date": "2026-12-13",
-   "uk": "15:10",
-   "home": "Granada",
-   "away": "Girona",
-   "comp": "La Liga 2",
-   "channels": [
-    "Premier Sports"
-   ],
-   "source": "premier"
-  },
-  {
-   "date": "2026-12-13",
-   "uk": "15:15",
-   "home": "Deportivo La Coruña",
-   "away": "Athletic Bilbao",
-   "comp": "La Liga",
-   "channels": [
-    "Premier Sports"
-   ],
-   "source": "premier"
-  },
-  {
-   "date": "2026-12-13",
    "uk": "16:00",
    "home": "Fenerbahçe",
    "away": "Trabzonspor",
@@ -563,117 +442,6 @@
    "source": "tff716",
    "round": 15,
    "score": "3-1"
-  },
-  {
-   "date": "2026-12-13",
-   "uk": "16:15",
-   "home": "Rennes",
-   "away": "Monaco",
-   "comp": "Ligue 1",
-   "channels": [
-    "Ligue 1+"
-   ],
-   "source": "ligue1"
-  },
-  {
-   "date": "2026-12-13",
-   "uk": "16:30",
-   "home": "Hoffenheim",
-   "away": "Bayern Munich",
-   "comp": "Bundesliga",
-   "channels": [
-    "Prime Video (pay-per-view)"
-   ],
-   "source": "k50"
-  },
-  {
-   "date": "2026-12-13",
-   "uk": "16:30",
-   "home": "Coventry City",
-   "away": "Aston Villa",
-   "comp": "Premier League",
-   "channels": [
-    "Sky Sports"
-   ],
-   "source": "pldec"
-  },
-  {
-   "date": "2026-12-13",
-   "uk": "17:00",
-   "home": "Parma",
-   "away": "Fiorentina",
-   "comp": "Serie A",
-   "channels": [
-    "DAZN"
-   ],
-   "source": "daznsa"
-  },
-  {
-   "date": "2026-12-13",
-   "uk": "17:30",
-   "home": "Real Sociedad",
-   "away": "Getafe",
-   "comp": "La Liga",
-   "channels": [
-    "Premier Sports"
-   ],
-   "source": "premier"
-  },
-  {
-   "date": "2026-12-13",
-   "uk": "18:30",
-   "home": "Werder Bremen",
-   "away": "Bayer Leverkusen",
-   "comp": "Bundesliga",
-   "channels": [
-    "Prime Video (pay-per-view)"
-   ],
-   "source": "k50"
-  },
-  {
-   "date": "2026-12-13",
-   "uk": "19:00",
-   "home": "Crystal Palace",
-   "away": "Manchester United",
-   "comp": "Premier League",
-   "channels": [
-    "TNT Sports",
-    "HBO Max"
-   ],
-   "source": "pldec"
-  },
-  {
-   "date": "2026-12-13",
-   "uk": "19:45",
-   "home": "Lyon",
-   "away": "Marseille",
-   "comp": "Ligue 1",
-   "channels": [
-    "Ligue 1+"
-   ],
-   "source": "ligue1"
-  },
-  {
-   "date": "2026-12-13",
-   "uk": "19:45",
-   "home": "Napoli",
-   "away": "Milan",
-   "comp": "Serie A",
-   "channels": [
-    "DAZN"
-   ],
-   "source": "daznsa"
-  },
-  {
-   "date": "2026-12-13",
-   "uk": "20:00",
-   "home": "Real Madrid",
-   "away": "Osasuna",
-   "comp": "La Liga",
-   "channels": [
-    "Premier Sports"
-   ],
-   "source": "premierlives"
   },
   {
    "date": "2026-12-14",
@@ -1187,9 +955,9 @@
    "away": "Racing Santander",
    "comp": "La Liga",
    "channels": [
-    "Premier Sports (TBC)"
+    "Premier Sports"
    ],
-   "source": "laliga17"
+   "source": "premierlives"
   },
   {
    "date": "2026-12-19",
