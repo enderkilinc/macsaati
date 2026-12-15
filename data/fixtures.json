@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14",
+ "generated": "2026-12-15",
  "sources": {
   "sky": {
    "name": "Sky Sports – Football on Sky",
@@ -457,50 +457,6 @@
    "source": "tff716",
    "round": 15,
    "score": "1-3"
-  },
-  {
-   "date": "2026-12-14",
-   "uk": "17:30",
-   "home": "Atalanta",
-   "away": "Genoa",
-   "comp": "Serie A",
-   "channels": [
-    "DAZN"
-   ],
-   "source": "daznsa"
-  },
-  {
-   "date": "2026-12-14",
-   "uk": "19:45",
-   "home": "Juventus",
-   "away": "Monza",
-   "comp": "Serie A",
-   "channels": [
-    "DAZN"
-   ],
-   "source": "daznsa"
-  },
-  {
-   "date": "2026-12-14",
-   "uk": "20:00",
-   "home": "Espanyol",
-   "away": "Celta Vigo",
-   "comp": "La Liga",
-   "channels": [
-    "Premier Sports"
-   ],
-   "source": "premier"
-  },
-  {
-   "date": "2026-12-14",
-   "uk": "20:00",
-   "home": "Hull City",
-   "away": "Tottenham Hotspur",
-   "comp": "Premier League",
-   "channels": [
-    "Sky Sports"
-   ],
-   "source": "pldec"
   },
   {
    "date": "2026-12-15",
