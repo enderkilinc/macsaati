@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16",
+ "generated": "2026-12-17",
  "sources": {
   "sky": {
    "name": "Sky Sports – Football on Sky",
@@ -324,6 +324,10 @@
   "legaseriea2021": {
    "name": "Lega Serie A – Comunicato Ufficiale N. 77: anticipi/posticipi rounds 20–21 (all matches on DAZN in the UK)",
    "url": "https://www.legaseriea.it/serie-a/news/20a-e-21a-giornata-ecco-quando-si-gioca"
+  },
+  "rfefcopa": {
+   "name": "RFEF – Copa del Rey round of 32 kick-off times (shown live on Premier Sports in the UK)",
+   "url": "https://rfef.es/en/noticias/Here-Are-the-Kickoff-Times-and-Broadcasters-for-the-Round-of-32"
   }
  },
  "fixtures": [
@@ -463,28 +467,6 @@
    "score": "1-3"
   },
   {
-   "date": "2026-12-16",
-   "uk": "19:30",
-   "home": "Crystal Palace",
-   "away": "Sunderland",
-   "comp": "Carabao Cup",
-   "channels": [
-    "Sky Sports+"
-   ],
-   "source": "sky"
-  },
-  {
-   "date": "2026-12-16",
-   "uk": "20:00",
-   "home": "Liverpool",
-   "away": "AFC Bournemouth",
-   "comp": "Carabao Cup",
-   "channels": [
-    "Sky Sports"
-   ],
-   "source": "k41"
-  },
-  {
    "date": "2026-12-17",
    "uk": "20:00",
    "home": "Fleetwood Town",
@@ -494,6 +476,28 @@
     "Sky Sports"
    ],
    "source": "k41"
+  },
+  {
+   "date": "2026-12-17",
+   "uk": "20:00",
+   "home": "Granada",
+   "away": "Athletic Bilbao",
+   "comp": "Copa del Rey",
+   "channels": [
+    "Premier Sports"
+   ],
+   "source": "rfefcopa"
+  },
+  {
+   "date": "2026-12-17",
+   "uk": "20:00",
+   "home": "Real Ávila",
+   "away": "Real Madrid",
+   "comp": "Copa del Rey",
+   "channels": [
+    "Premier Sports"
+   ],
+   "source": "rfefcopa"
   },
   {
    "date": "2026-12-17",
@@ -982,6 +986,17 @@
    "source": "laliga17"
   },
   {
+   "date": "2026-12-19",
+   "uk": "20:00",
+   "home": "Almería",
+   "away": "Real Valladolid",
+   "comp": "La Liga 2",
+   "channels": [
+    "Premier Sports"
+   ],
+   "source": "premier"
+  },
+  {
    "date": "2026-12-20",
    "uk": "10:30",
    "home": "Gençlerbirliği",
@@ -1024,9 +1039,9 @@
    "away": "Málaga",
    "comp": "La Liga",
    "channels": [
-    "Premier Sports (TBC)"
+    "Premier Sports"
    ],
-   "source": "laliga17"
+   "source": "premier"
   },
   {
    "date": "2026-12-20",
@@ -1115,9 +1130,9 @@
    "away": "Atlético Madrid",
    "comp": "La Liga",
    "channels": [
-    "Premier Sports (TBC)"
+    "Premier Sports"
    ],
-   "source": "laliga17"
+   "source": "premier"
   },
   {
    "date": "2026-12-20",
@@ -1173,9 +1188,9 @@
    "away": "Elche",
    "comp": "La Liga",
    "channels": [
-    "Premier Sports (TBC)"
+    "Premier Sports"
    ],
-   "source": "laliga17"
+   "source": "premier"
   },
   {
    "date": "2026-12-20",
