@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19",
+ "generated": "2026-12-20",
  "sources": {
   "sky": {
    "name": "Sky Sports – Football on Sky",
@@ -382,84 +382,6 @@
   },
   {
    "date": "2026-12-19",
-   "uk": "12:30",
-   "home": "Birmingham City",
-   "away": "West Ham United",
-   "comp": "Championship",
-   "channels": [
-    "Sky Sports"
-   ],
-   "source": "skyefl"
-  },
-  {
-   "date": "2026-12-19",
-   "uk": "12:30",
-   "home": "Swansea City",
-   "away": "Preston North End",
-   "comp": "Championship",
-   "channels": [
-    "Sky Sports+"
-   ],
-   "source": "sky"
-  },
-  {
-   "date": "2026-12-19",
-   "uk": "12:30",
-   "home": "Watford",
-   "away": "Bolton Wanderers",
-   "comp": "Championship",
-   "channels": [
-    "Sky Sports+"
-   ],
-   "source": "sky"
-  },
-  {
-   "date": "2026-12-19",
-   "uk": "12:30",
-   "home": "Barnsley",
-   "away": "Huddersfield Town",
-   "comp": "League One",
-   "channels": [
-    "Sky Sports+"
-   ],
-   "source": "sky"
-  },
-  {
-   "date": "2026-12-19",
-   "uk": "12:30",
-   "home": "Sheffield Wednesday",
-   "away": "Luton Town",
-   "comp": "League One",
-   "channels": [
-    "Sky Sports+"
-   ],
-   "source": "sky"
-  },
-  {
-   "date": "2026-12-19",
-   "uk": "12:30",
-   "home": "Brentford",
-   "away": "Newcastle United",
-   "comp": "Premier League",
-   "channels": [
-    "TNT Sports",
-    "HBO Max"
-   ],
-   "source": "pldec"
-  },
-  {
-   "date": "2026-12-19",
-   "uk": "13:00",
-   "home": "Sevilla",
-   "away": "Racing Santander",
-   "comp": "La Liga",
-   "channels": [
-    "Premier Sports"
-   ],
-   "source": "premierlives"
-  },
-  {
-   "date": "2026-12-19",
    "uk": "13:00",
    "home": "Başakşehir",
    "away": "Erzurumspor FK",
@@ -475,28 +397,6 @@
   },
   {
    "date": "2026-12-19",
-   "uk": "14:00",
-   "home": "Sassuolo",
-   "away": "Parma",
-   "comp": "Serie A",
-   "channels": [
-    "DAZN"
-   ],
-   "source": "daznsa"
-  },
-  {
-   "date": "2026-12-19",
-   "uk": "15:15",
-   "home": "Valencia",
-   "away": "Espanyol",
-   "comp": "La Liga",
-   "channels": [
-    "Premier Sports"
-   ],
-   "source": "premierlives"
-  },
-  {
-   "date": "2026-12-19",
    "uk": "16:00",
    "home": "Galatasaray",
    "away": "Alanyaspor",
@@ -509,72 +409,6 @@
    "source": "tff716",
    "round": 16,
    "score": "1-1"
-  },
-  {
-   "date": "2026-12-19",
-   "uk": "17:30",
-   "home": "RB Leipzig",
-   "away": "Borussia Dortmund",
-   "comp": "Bundesliga",
-   "channels": [
-    "Sky Sports"
-   ],
-   "source": "k51"
-  },
-  {
-   "date": "2026-12-19",
-   "uk": "17:30",
-   "home": "Osasuna",
-   "away": "Villarreal",
-   "comp": "La Liga",
-   "channels": [
-    "Premier Sports"
-   ],
-   "source": "premierlives"
-  },
-  {
-   "date": "2026-12-19",
-   "uk": "17:30",
-   "home": "Liverpool",
-   "away": "Tottenham Hotspur",
-   "comp": "Premier League",
-   "channels": [
-    "Sky Sports"
-   ],
-   "source": "pldec"
-  },
-  {
-   "date": "2026-12-19",
-   "uk": "19:45",
-   "home": "Roma",
-   "away": "Juventus",
-   "comp": "Serie A",
-   "channels": [
-    "DAZN"
-   ],
-   "source": "daznsa"
-  },
-  {
-   "date": "2026-12-19",
-   "uk": "20:00",
-   "home": "Barcelona",
-   "away": "Real Sociedad",
-   "comp": "La Liga",
-   "channels": [
-    "Disney+"
-   ],
-   "source": "laliga17"
-  },
-  {
-   "date": "2026-12-19",
-   "uk": "20:00",
-   "home": "Almería",
-   "away": "Real Valladolid",
-   "comp": "La Liga 2",
-   "channels": [
-    "Premier Sports"
-   ],
-   "source": "premier"
   },
   {
    "date": "2026-12-20",
