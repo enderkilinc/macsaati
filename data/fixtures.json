@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20",
+ "generated": "2026-12-21",
  "sources": {
   "sky": {
    "name": "Sky Sports – Football on Sky",
@@ -427,39 +427,6 @@
   },
   {
    "date": "2026-12-20",
-   "uk": "11:30",
-   "home": "Fiorentina",
-   "away": "Bologna",
-   "comp": "Serie A",
-   "channels": [
-    "DAZN"
-   ],
-   "source": "daznsa"
-  },
-  {
-   "date": "2026-12-20",
-   "uk": "12:00",
-   "home": "Aberdeen",
-   "away": "Celtic",
-   "comp": "Scottish Premiership",
-   "channels": [
-    "Sky Sports"
-   ],
-   "source": "k39"
-  },
-  {
-   "date": "2026-12-20",
-   "uk": "13:00",
-   "home": "Rayo Vallecano",
-   "away": "Málaga",
-   "comp": "La Liga",
-   "channels": [
-    "Premier Sports"
-   ],
-   "source": "premier"
-  },
-  {
-   "date": "2026-12-20",
    "uk": "13:00",
    "home": "Samsunspor",
    "away": "Gaziantep FK",
@@ -475,83 +442,6 @@
   },
   {
    "date": "2026-12-20",
-   "uk": "14:00",
-   "home": "Brighton & Hove Albion",
-   "away": "Ipswich Town",
-   "comp": "Premier League",
-   "channels": [
-    "Sky Sports"
-   ],
-   "source": "pldec"
-  },
-  {
-   "date": "2026-12-20",
-   "uk": "14:00",
-   "home": "Sunderland",
-   "away": "Crystal Palace",
-   "comp": "Premier League",
-   "channels": [
-    "Sky Sports"
-   ],
-   "source": "pldec"
-  },
-  {
-   "date": "2026-12-20",
-   "uk": "14:00",
-   "home": "Torino",
-   "away": "Cagliari",
-   "comp": "Serie A",
-   "channels": [
-    "DAZN"
-   ],
-   "source": "daznsa"
-  },
-  {
-   "date": "2026-12-20",
-   "uk": "14:00",
-   "home": "Venezia",
-   "away": "Monza",
-   "comp": "Serie A",
-   "channels": [
-    "DAZN"
-   ],
-   "source": "daznsa"
-  },
-  {
-   "date": "2026-12-20",
-   "uk": "14:30",
-   "home": "SC Freiburg",
-   "away": "VfB Stuttgart",
-   "comp": "Bundesliga",
-   "channels": [
-    "Prime Video (pay-per-view)"
-   ],
-   "source": "k51"
-  },
-  {
-   "date": "2026-12-20",
-   "uk": "14:30",
-   "home": "Rangers",
-   "away": "Hearts",
-   "comp": "Scottish Premiership",
-   "channels": [
-    "Sky Sports"
-   ],
-   "source": "k39"
-  },
-  {
-   "date": "2026-12-20",
-   "uk": "15:15",
-   "home": "Celta Vigo",
-   "away": "Atlético Madrid",
-   "comp": "La Liga",
-   "channels": [
-    "Premier Sports"
-   ],
-   "source": "premier"
-  },
-  {
-   "date": "2026-12-20",
    "uk": "16:00",
    "home": "Beşiktaş",
    "away": "Çaykur Rizespor",
@@ -564,94 +454,6 @@
    "source": "tff716",
    "round": 16,
    "score": "3-0"
-  },
-  {
-   "date": "2026-12-20",
-   "uk": "16:30",
-   "home": "Union Berlin",
-   "away": "Hoffenheim",
-   "comp": "Bundesliga",
-   "channels": [
-    "Prime Video (pay-per-view)"
-   ],
-   "source": "k51"
-  },
-  {
-   "date": "2026-12-20",
-   "uk": "16:30",
-   "home": "Arsenal",
-   "away": "Manchester United",
-   "comp": "Premier League",
-   "channels": [
-    "Sky Sports"
-   ],
-   "source": "pldec"
-  },
-  {
-   "date": "2026-12-20",
-   "uk": "17:00",
-   "home": "Genoa",
-   "away": "Udinese",
-   "comp": "Serie A",
-   "channels": [
-    "DAZN"
-   ],
-   "source": "daznsa"
-  },
-  {
-   "date": "2026-12-20",
-   "uk": "17:30",
-   "home": "Alavés",
-   "away": "Elche",
-   "comp": "La Liga",
-   "channels": [
-    "Premier Sports"
-   ],
-   "source": "premier"
-  },
-  {
-   "date": "2026-12-20",
-   "uk": "17:30",
-   "home": "Getafe",
-   "away": "Levante",
-   "comp": "La Liga",
-   "channels": [
-    "Premier Sports (TBC)"
-   ],
-   "source": "laliga17"
-  },
-  {
-   "date": "2026-12-20",
-   "uk": "18:30",
-   "home": "Schalke 04",
-   "away": "Borussia Mönchengladbach",
-   "comp": "Bundesliga",
-   "channels": [
-    "Prime Video (pay-per-view)"
-   ],
-   "source": "k51"
-  },
-  {
-   "date": "2026-12-20",
-   "uk": "19:45",
-   "home": "Atalanta",
-   "away": "Napoli",
-   "comp": "Serie A",
-   "channels": [
-    "DAZN"
-   ],
-   "source": "daznsa"
-  },
-  {
-   "date": "2026-12-20",
-   "uk": "20:00",
-   "home": "Deportivo La Coruña",
-   "away": "Real Madrid",
-   "comp": "La Liga",
-   "channels": [
-    "Premier Sports"
-   ],
-   "source": "premier"
   },
   {
    "date": "2026-12-21",
