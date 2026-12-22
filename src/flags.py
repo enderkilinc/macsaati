@@ -42,7 +42,7 @@ F = {
  "US": _h(*["#B22234","#fff"]*3+["#B22234"]) + '<rect width="13" height="10.8" fill="#3C3B6E"/>',
 }
 COMP_FLAG = {"Süper Lig":"TR","Premier League":"ENG","Championship":"ENG","League One":"ENG","League Two":"ENG","FA Cup":"ENG","EFL Trophy":"ENG",
-             "Scottish Premiership":"SCO","Scottish Championship":"SCO","La Liga":"ES","La Liga 2":"ES","Serie A":"IT","Bundesliga":"DE","Ligue 1":"FR","MLS":"US"}
+             "Scottish Premiership":"SCO","Scottish Championship":"SCO","Scottish Cup":"SCO","Supercoppa Italiana":"IT","La Liga":"ES","La Liga 2":"ES","Serie A":"IT","Bundesliga":"DE","Ligue 1":"FR","MLS":"US"}
 TEAM_FLAG = {"Türkiye":"TR","England":"ENG","Scotland":"SCO","Spain":"ES","Italy":"IT","Germany":"DE","France":"FR","Netherlands":"NL","Belgium":"BE",
              "Austria":"AT","Republic of Ireland":"IE","Poland":"PL","Romania":"RO","Hungary":"HU","Ukraine":"UA","Estonia":"EE","Latvia":"LV","Armenia":"AM",
              "Bulgaria":"BG","Luxembourg":"LU","Czechia":"CZ","Switzerland":"CH","Sweden":"SE","Denmark":"DK","Finland":"FI","Norway":"NO","Iceland":"IS",

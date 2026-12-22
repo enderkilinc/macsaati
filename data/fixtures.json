@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21",
+ "generated": "2026-12-22",
  "sources": {
   "sky": {
    "name": "Sky Sports – Football on Sky",
@@ -332,6 +332,54 @@
   "laliga19": {
    "name": "LALIGA – Matchday 19 (UK times)",
    "url": "https://www.laliga.com/en-GB/laliga-easports/results/2026-27/gameweek-19"
+  },
+  "supercoppa": {
+   "name": "Inter – Supercoppa Italiana v Lazio, 22 December (live on Premier Sports in the UK)",
+   "url": "https://www.inter.it/en/news/supercoppa-italiana-inter-lazio-22-december-2026-san-siro"
+  },
+  "scocup4": {
+   "name": "Scottish FA – Scottish Cup fourth round TV selections",
+   "url": "https://www.scottishfa.co.uk/en/news/scottish-gas-mens-scottish-cup-television-selections-confirmed-for-fourth-round-weekend"
+  },
+  "jmt16oxf": {
+   "name": "Oxford United – Jersey Mike's Trophy round of 16 fixture details",
+   "url": "https://www.oufc.co.uk/news/oxford-united-vs-peterborough-united-fixture-and-ticket-details"
+  },
+  "jmt16hud": {
+   "name": "Huddersfield Town – Jersey Mike's Trophy round of 16 date confirmed",
+   "url": "https://www.htafc.com/news/2026/december/15/jersey-mike-s-trophy-round-of-16-draw-on-saturday"
+  },
+  "skychfeb": {
+   "name": "Sky Sports – Championship fixtures (Feb 2027)",
+   "url": "https://www.skysports.com/championship-scores-fixtures/2027-02-01"
+  },
+  "skyl1feb": {
+   "name": "Sky Sports – League One fixtures (Feb 2027)",
+   "url": "https://www.skysports.com/league-1-scores-fixtures/2027-02-01"
+  },
+  "skychmar": {
+   "name": "Sky Sports – Championship fixtures (Mar 2027)",
+   "url": "https://www.skysports.com/championship-scores-fixtures/2027-03-01"
+  },
+  "skyl1mar": {
+   "name": "Sky Sports – League One fixtures (Mar 2027)",
+   "url": "https://www.skysports.com/league-1-scores-fixtures/2027-03-01"
+  },
+  "bl19": {
+   "name": "Bundesliga – Matchday 19 fixtures",
+   "url": "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/19"
+  },
+  "bl20": {
+   "name": "Bundesliga – Matchday 20 fixtures",
+   "url": "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/20"
+  },
+  "bl21": {
+   "name": "Bundesliga – Matchday 21 fixtures",
+   "url": "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/21"
+  },
+  "bl22": {
+   "name": "Bundesliga – Matchday 22 fixtures",
+   "url": "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/22"
   }
  },
  "fixtures": [
@@ -471,28 +519,6 @@
    "score": "0-1"
   },
   {
-   "date": "2026-12-21",
-   "uk": "20:00",
-   "home": "Athletic Bilbao",
-   "away": "Real Betis",
-   "comp": "La Liga",
-   "channels": [
-    "Premier Sports"
-   ],
-   "source": "premier"
-  },
-  {
-   "date": "2026-12-21",
-   "uk": "20:00",
-   "home": "Chelsea",
-   "away": "Aston Villa",
-   "comp": "Premier League",
-   "channels": [
-    "Sky Sports"
-   ],
-   "source": "pldec"
-  },
-  {
    "date": "2026-12-22",
    "uk": "19:00",
    "home": "Barnet",
@@ -546,6 +572,17 @@
     "Sky Sports+"
    ],
    "source": "sky"
+  },
+  {
+   "date": "2026-12-22",
+   "uk": "20:00",
+   "home": "Inter",
+   "away": "Lazio",
+   "comp": "Supercoppa Italiana",
+   "channels": [
+    "Premier Sports"
+   ],
+   "source": "supercoppa"
   },
   {
    "date": "2026-12-26",
@@ -2193,17 +2230,6 @@
   {
    "date": "2027-01-08",
    "uk": "20:00",
-   "home": "Burton Albion",
-   "away": "Blackpool",
-   "comp": "League One",
-   "channels": [
-    "Sky Sports"
-   ],
-   "source": "skyefl"
-  },
-  {
-   "date": "2027-01-08",
-   "uk": "20:00",
    "home": "Elche",
    "away": "Getafe",
    "comp": "La Liga",
@@ -2566,6 +2592,28 @@
   },
   {
    "date": "2027-01-12",
+   "uk": "19:00",
+   "home": "Stockport County",
+   "away": "Huddersfield Town",
+   "comp": "EFL Trophy",
+   "channels": [
+    "Sky Sports+"
+   ],
+   "source": "jmt16hud"
+  },
+  {
+   "date": "2027-01-12",
+   "uk": "19:00",
+   "home": "Oxford United",
+   "away": "Peterborough United",
+   "comp": "EFL Trophy",
+   "channels": [
+    "Sky Sports+"
+   ],
+   "source": "jmt16oxf"
+  },
+  {
+   "date": "2027-01-12",
    "uk": "19:45",
    "home": "Notts County",
    "away": "Blackpool",
@@ -2658,6 +2706,17 @@
   },
   {
    "date": "2027-01-15",
+   "uk": "19:45",
+   "home": "Brechin City",
+   "away": "Dundee",
+   "comp": "Scottish Cup",
+   "channels": [
+    "BBC Scotland"
+   ],
+   "source": "scocup4"
+  },
+  {
+   "date": "2027-01-15",
    "uk": "20:00",
    "home": "West Ham United",
    "away": "Swansea City",
@@ -2680,6 +2739,17 @@
    ],
    "source": "tffsl",
    "round": 17
+  },
+  {
+   "date": "2027-01-16",
+   "uk": "12:15",
+   "home": "Greenock Morton",
+   "away": "Aberdeen",
+   "comp": "Scottish Cup",
+   "channels": [
+    "BBC One Scotland"
+   ],
+   "source": "scocup4"
   },
   {
    "date": "2027-01-16",
@@ -2930,6 +3000,17 @@
   },
   {
    "date": "2027-01-17",
+   "uk": "13:00",
+   "home": "Ross County",
+   "away": "Rangers",
+   "comp": "Scottish Cup",
+   "channels": [
+    "Premier Sports"
+   ],
+   "source": "scocup4"
+  },
+  {
+   "date": "2027-01-17",
    "uk": "14:00",
    "home": "Paris FC",
    "away": "Toulouse",
@@ -2985,6 +3066,17 @@
    ],
    "source": "tffsl",
    "round": 17
+  },
+  {
+   "date": "2027-01-17",
+   "uk": "16:00",
+   "home": "Motherwell",
+   "away": "Celtic",
+   "comp": "Scottish Cup",
+   "channels": [
+    "Premier Sports"
+   ],
+   "source": "scocup4"
   },
   {
    "date": "2027-01-17",
@@ -3076,6 +3168,17 @@
     "DAZN"
    ],
    "source": "legaseriea2021"
+  },
+  {
+   "date": "2027-01-18",
+   "uk": "19:45",
+   "home": "Partick Thistle",
+   "away": "St Mirren",
+   "comp": "Scottish Cup",
+   "channels": [
+    "Premier Sports"
+   ],
+   "source": "scocup4"
   },
   {
    "date": "2027-01-18",
@@ -4802,6 +4905,18 @@
   },
   {
    "date": "2027-01-29",
+   "uk": "19:30",
+   "home": "FC Augsburg",
+   "away": "Eintracht Frankfurt",
+   "comp": "Bundesliga",
+   "channels": [
+    "BBC iPlayer",
+    "BBC Sport website"
+   ],
+   "source": "bl19"
+  },
+  {
+   "date": "2027-01-29",
    "uk": "19:45",
    "home": "Brest",
    "away": "Strasbourg",
@@ -4952,6 +5067,17 @@
     "Sky Sports"
    ],
    "source": "pljan"
+  },
+  {
+   "date": "2027-01-30",
+   "uk": "17:30",
+   "home": "Bayern Munich",
+   "away": "Schalke 04",
+   "comp": "Bundesliga",
+   "channels": [
+    "Sky Sports"
+   ],
+   "source": "bl19"
   },
   {
    "date": "2027-01-30",
@@ -5118,6 +5244,17 @@
   },
   {
    "date": "2027-01-31",
+   "uk": "14:30",
+   "home": "Union Berlin",
+   "away": "Bayer Leverkusen",
+   "comp": "Bundesliga",
+   "channels": [
+    "Prime Video (pay-per-view)"
+   ],
+   "source": "bl19"
+  },
+  {
+   "date": "2027-01-31",
    "uk": "16:00",
    "home": "Galatasaray",
    "away": "Erzurumspor FK",
@@ -5151,6 +5288,28 @@
     "Sky Sports"
    ],
    "source": "pljan"
+  },
+  {
+   "date": "2027-01-31",
+   "uk": "16:30",
+   "home": "Borussia Dortmund",
+   "away": "Hoffenheim",
+   "comp": "Bundesliga",
+   "channels": [
+    "Prime Video (pay-per-view)"
+   ],
+   "source": "bl19"
+  },
+  {
+   "date": "2027-01-31",
+   "uk": "18:30",
+   "home": "FC Köln",
+   "away": "VfB Stuttgart",
+   "comp": "Bundesliga",
+   "channels": [
+    "Prime Video (pay-per-view)"
+   ],
+   "source": "bl19"
   },
   {
    "date": "2027-01-31",
@@ -5189,6 +5348,17 @@
    "source": "pljan"
   },
   {
+   "date": "2027-02-02",
+   "uk": "19:45",
+   "home": "Luton Town",
+   "away": "Cambridge United",
+   "comp": "League One",
+   "channels": [
+    "Sky Sports+"
+   ],
+   "source": "skyl1feb"
+  },
+  {
    "date": "2027-02-03",
    "uk": "20:00",
    "home": "Motherwell",
@@ -5198,6 +5368,889 @@
     "Sky Sports"
    ],
    "source": "spfl51541"
+  },
+  {
+   "date": "2027-02-05",
+   "uk": "19:30",
+   "home": "Werder Bremen",
+   "away": "FC Köln",
+   "comp": "Bundesliga",
+   "channels": [
+    "BBC iPlayer",
+    "BBC Sport website"
+   ],
+   "source": "bl20"
+  },
+  {
+   "date": "2027-02-05",
+   "uk": "20:00",
+   "home": "Bristol City",
+   "away": "Middlesbrough",
+   "comp": "Championship",
+   "channels": [
+    "Sky Sports"
+   ],
+   "source": "skychfeb"
+  },
+  {
+   "date": "2027-02-06",
+   "uk": "12:30",
+   "home": "Charlton Athletic",
+   "away": "Wolves",
+   "comp": "Championship",
+   "channels": [
+    "Sky Sports"
+   ],
+   "source": "skychfeb"
+  },
+  {
+   "date": "2027-02-06",
+   "uk": "12:30",
+   "home": "Watford",
+   "away": "Sheffield United",
+   "comp": "Championship",
+   "channels": [
+    "Sky Sports+"
+   ],
+   "source": "skychfeb"
+  },
+  {
+   "date": "2027-02-06",
+   "uk": "12:30",
+   "home": "Wrexham",
+   "away": "Lincoln City",
+   "comp": "Championship",
+   "channels": [
+    "Sky Sports+"
+   ],
+   "source": "skychfeb"
+  },
+  {
+   "date": "2027-02-06",
+   "uk": "12:30",
+   "home": "Leicester City",
+   "away": "MK Dons",
+   "comp": "League One",
+   "channels": [
+    "Sky Sports+"
+   ],
+   "source": "skyl1feb"
+  },
+  {
+   "date": "2027-02-06",
+   "uk": "12:30",
+   "home": "Reading",
+   "away": "Oxford United",
+   "comp": "League One",
+   "channels": [
+    "Sky Sports+"
+   ],
+   "source": "skyl1feb"
+  },
+  {
+   "date": "2027-02-06",
+   "uk": "17:30",
+   "home": "Hamburger SV",
+   "away": "RB Leipzig",
+   "comp": "Bundesliga",
+   "channels": [
+    "Sky Sports"
+   ],
+   "source": "bl20"
+  },
+  {
+   "date": "2027-02-07",
+   "uk": "12:00",
+   "home": "Blackburn Rovers",
+   "away": "Burnley",
+   "comp": "Championship",
+   "channels": [
+    "Sky Sports"
+   ],
+   "source": "skychfeb"
+  },
+  {
+   "date": "2027-02-07",
+   "uk": "14:30",
+   "home": "Bayern Munich",
+   "away": "SV Elversberg",
+   "comp": "Bundesliga",
+   "channels": [
+    "Prime Video (pay-per-view)"
+   ],
+   "source": "bl20"
+  },
+  {
+   "date": "2027-02-07",
+   "uk": "16:30",
+   "home": "SC Paderborn",
+   "away": "Borussia Dortmund",
+   "comp": "Bundesliga",
+   "channels": [
+    "Prime Video (pay-per-view)"
+   ],
+   "source": "bl20"
+  },
+  {
+   "date": "2027-02-09",
+   "uk": "19:45",
+   "home": "AFC Wimbledon",
+   "away": "Burton Albion",
+   "comp": "League One",
+   "channels": [
+    "Sky Sports+"
+   ],
+   "source": "skyl1feb"
+  },
+  {
+   "date": "2027-02-09",
+   "uk": "19:45",
+   "home": "Blackpool",
+   "away": "Barnsley",
+   "comp": "League One",
+   "channels": [
+    "Sky Sports+"
+   ],
+   "source": "skyl1feb"
+  },
+  {
+   "date": "2027-02-09",
+   "uk": "19:45",
+   "home": "Cambridge United",
+   "away": "Bradford City",
+   "comp": "League One",
+   "channels": [
+    "Sky Sports+"
+   ],
+   "source": "skyl1feb"
+  },
+  {
+   "date": "2027-02-09",
+   "uk": "19:45",
+   "home": "Leyton Orient",
+   "away": "Bromley",
+   "comp": "League One",
+   "channels": [
+    "Sky Sports+"
+   ],
+   "source": "skyl1feb"
+  },
+  {
+   "date": "2027-02-09",
+   "uk": "19:45",
+   "home": "Mansfield Town",
+   "away": "Reading",
+   "comp": "League One",
+   "channels": [
+    "Sky Sports+"
+   ],
+   "source": "skyl1feb"
+  },
+  {
+   "date": "2027-02-09",
+   "uk": "19:45",
+   "home": "MK Dons",
+   "away": "Wigan Athletic",
+   "comp": "League One",
+   "channels": [
+    "Sky Sports+"
+   ],
+   "source": "skyl1feb"
+  },
+  {
+   "date": "2027-02-09",
+   "uk": "19:45",
+   "home": "Notts County",
+   "away": "Doncaster Rovers",
+   "comp": "League One",
+   "channels": [
+    "Sky Sports+"
+   ],
+   "source": "skyl1feb"
+  },
+  {
+   "date": "2027-02-09",
+   "uk": "19:45",
+   "home": "Oxford United",
+   "away": "Huddersfield Town",
+   "comp": "League One",
+   "channels": [
+    "Sky Sports+"
+   ],
+   "source": "skyl1feb"
+  },
+  {
+   "date": "2027-02-09",
+   "uk": "19:45",
+   "home": "Sheffield Wednesday",
+   "away": "Wycombe Wanderers",
+   "comp": "League One",
+   "channels": [
+    "Sky Sports+"
+   ],
+   "source": "skyl1feb"
+  },
+  {
+   "date": "2027-02-09",
+   "uk": "19:45",
+   "home": "Stevenage",
+   "away": "Peterborough United",
+   "comp": "League One",
+   "channels": [
+    "Sky Sports+"
+   ],
+   "source": "skyl1feb"
+  },
+  {
+   "date": "2027-02-09",
+   "uk": "19:45",
+   "home": "Stockport County",
+   "away": "Luton Town",
+   "comp": "League One",
+   "channels": [
+    "Sky Sports+"
+   ],
+   "source": "skyl1feb"
+  },
+  {
+   "date": "2027-02-10",
+   "uk": "20:00",
+   "home": "Plymouth Argyle",
+   "away": "Leicester City",
+   "comp": "League One",
+   "channels": [
+    "Sky Sports"
+   ],
+   "source": "skyl1feb"
+  },
+  {
+   "date": "2027-02-12",
+   "uk": "19:30",
+   "home": "SV Elversberg",
+   "away": "Schalke 04",
+   "comp": "Bundesliga",
+   "channels": [
+    "BBC iPlayer",
+    "BBC Sport website"
+   ],
+   "source": "bl21"
+  },
+  {
+   "date": "2027-02-12",
+   "uk": "20:00",
+   "home": "Birmingham City",
+   "away": "Derby County",
+   "comp": "Championship",
+   "channels": [
+    "Sky Sports"
+   ],
+   "source": "skychfeb"
+  },
+  {
+   "date": "2027-02-13",
+   "uk": "12:30",
+   "home": "Bristol City",
+   "away": "Southampton",
+   "comp": "Championship",
+   "channels": [
+    "Sky Sports+"
+   ],
+   "source": "skychfeb"
+  },
+  {
+   "date": "2027-02-13",
+   "uk": "12:30",
+   "home": "Millwall",
+   "away": "Blackburn Rovers",
+   "comp": "Championship",
+   "channels": [
+    "Sky Sports+"
+   ],
+   "source": "skychfeb"
+  },
+  {
+   "date": "2027-02-13",
+   "uk": "12:30",
+   "home": "Portsmouth",
+   "away": "Charlton Athletic",
+   "comp": "Championship",
+   "channels": [
+    "Sky Sports"
+   ],
+   "source": "skychfeb"
+  },
+  {
+   "date": "2027-02-13",
+   "uk": "12:30",
+   "home": "Mansfield Town",
+   "away": "Bradford City",
+   "comp": "League One",
+   "channels": [
+    "Sky Sports+"
+   ],
+   "source": "skyl1feb"
+  },
+  {
+   "date": "2027-02-13",
+   "uk": "12:30",
+   "home": "MK Dons",
+   "away": "Wycombe Wanderers",
+   "comp": "League One",
+   "channels": [
+    "Sky Sports+"
+   ],
+   "source": "skyl1feb"
+  },
+  {
+   "date": "2027-02-13",
+   "uk": "17:30",
+   "home": "FC Köln",
+   "away": "Hamburger SV",
+   "comp": "Bundesliga",
+   "channels": [
+    "Sky Sports"
+   ],
+   "source": "bl21"
+  },
+  {
+   "date": "2027-02-13",
+   "uk": "17:30",
+   "home": "Lincoln City",
+   "away": "Preston North End",
+   "comp": "Championship",
+   "channels": [
+    "Sky Sports"
+   ],
+   "source": "skychfeb"
+  },
+  {
+   "date": "2027-02-14",
+   "uk": "12:00",
+   "home": "Cardiff City",
+   "away": "Bolton Wanderers",
+   "comp": "Championship",
+   "channels": [
+    "Sky Sports"
+   ],
+   "source": "skychfeb"
+  },
+  {
+   "date": "2027-02-14",
+   "uk": "14:30",
+   "home": "FC Augsburg",
+   "away": "Werder Bremen",
+   "comp": "Bundesliga",
+   "channels": [
+    "Prime Video (pay-per-view)"
+   ],
+   "source": "bl21"
+  },
+  {
+   "date": "2027-02-14",
+   "uk": "16:30",
+   "home": "SC Freiburg",
+   "away": "Eintracht Frankfurt",
+   "comp": "Bundesliga",
+   "channels": [
+    "Prime Video (pay-per-view)"
+   ],
+   "source": "bl21"
+  },
+  {
+   "date": "2027-02-16",
+   "uk": "19:45",
+   "home": "Charlton Athletic",
+   "away": "Burnley",
+   "comp": "Championship",
+   "channels": [
+    "Sky Sports+"
+   ],
+   "source": "skychfeb"
+  },
+  {
+   "date": "2027-02-16",
+   "uk": "19:45",
+   "home": "Derby County",
+   "away": "QPR",
+   "comp": "Championship",
+   "channels": [
+    "Sky Sports+"
+   ],
+   "source": "skychfeb"
+  },
+  {
+   "date": "2027-02-16",
+   "uk": "19:45",
+   "home": "Middlesbrough",
+   "away": "Stoke City",
+   "comp": "Championship",
+   "channels": [
+    "Sky Sports+"
+   ],
+   "source": "skychfeb"
+  },
+  {
+   "date": "2027-02-16",
+   "uk": "19:45",
+   "home": "Preston North End",
+   "away": "Birmingham City",
+   "comp": "Championship",
+   "channels": [
+    "Sky Sports+"
+   ],
+   "source": "skychfeb"
+  },
+  {
+   "date": "2027-02-16",
+   "uk": "19:45",
+   "home": "Sheffield United",
+   "away": "Portsmouth",
+   "comp": "Championship",
+   "channels": [
+    "Sky Sports+"
+   ],
+   "source": "skychfeb"
+  },
+  {
+   "date": "2027-02-16",
+   "uk": "19:45",
+   "home": "West Brom",
+   "away": "Wrexham",
+   "comp": "Championship",
+   "channels": [
+    "Sky Sports+"
+   ],
+   "source": "skychfeb"
+  },
+  {
+   "date": "2027-02-16",
+   "uk": "19:45",
+   "home": "West Ham United",
+   "away": "Lincoln City",
+   "comp": "Championship",
+   "channels": [
+    "Sky Sports+"
+   ],
+   "source": "skychfeb"
+  },
+  {
+   "date": "2027-02-16",
+   "uk": "20:00",
+   "home": "Blackburn Rovers",
+   "away": "Bristol City",
+   "comp": "Championship",
+   "channels": [
+    "Sky Sports"
+   ],
+   "source": "skychfeb"
+  },
+  {
+   "date": "2027-02-17",
+   "uk": "19:45",
+   "home": "Bolton Wanderers",
+   "away": "Wolves",
+   "comp": "Championship",
+   "channels": [
+    "Sky Sports+"
+   ],
+   "source": "skychfeb"
+  },
+  {
+   "date": "2027-02-17",
+   "uk": "19:45",
+   "home": "Southampton",
+   "away": "Norwich City",
+   "comp": "Championship",
+   "channels": [
+    "Sky Sports+"
+   ],
+   "source": "skychfeb"
+  },
+  {
+   "date": "2027-02-17",
+   "uk": "19:45",
+   "home": "Swansea City",
+   "away": "Millwall",
+   "comp": "Championship",
+   "channels": [
+    "Sky Sports+"
+   ],
+   "source": "skychfeb"
+  },
+  {
+   "date": "2027-02-17",
+   "uk": "20:00",
+   "home": "Watford",
+   "away": "Cardiff City",
+   "comp": "Championship",
+   "channels": [
+    "Sky Sports"
+   ],
+   "source": "skychfeb"
+  },
+  {
+   "date": "2027-02-19",
+   "uk": "19:30",
+   "home": "Schalke 04",
+   "away": "SC Freiburg",
+   "comp": "Bundesliga",
+   "channels": [
+    "BBC iPlayer",
+    "BBC Sport website"
+   ],
+   "source": "bl22"
+  },
+  {
+   "date": "2027-02-19",
+   "uk": "20:00",
+   "home": "Middlesbrough",
+   "away": "Birmingham City",
+   "comp": "Championship",
+   "channels": [
+    "Sky Sports"
+   ],
+   "source": "skychfeb"
+  },
+  {
+   "date": "2027-02-20",
+   "uk": "12:30",
+   "home": "Sheffield United",
+   "away": "Stoke City",
+   "comp": "Championship",
+   "channels": [
+    "Sky Sports+"
+   ],
+   "source": "skychfeb"
+  },
+  {
+   "date": "2027-02-20",
+   "uk": "12:30",
+   "home": "Watford",
+   "away": "Bristol City",
+   "comp": "Championship",
+   "channels": [
+    "Sky Sports+"
+   ],
+   "source": "skychfeb"
+  },
+  {
+   "date": "2027-02-20",
+   "uk": "12:30",
+   "home": "West Brom",
+   "away": "Wolves",
+   "comp": "Championship",
+   "channels": [
+    "Sky Sports"
+   ],
+   "source": "skychfeb"
+  },
+  {
+   "date": "2027-02-20",
+   "uk": "12:30",
+   "home": "Leicester City",
+   "away": "Stockport County",
+   "comp": "League One",
+   "channels": [
+    "Sky Sports+"
+   ],
+   "source": "skyl1feb"
+  },
+  {
+   "date": "2027-02-20",
+   "uk": "12:30",
+   "home": "Wigan Athletic",
+   "away": "Sheffield Wednesday",
+   "comp": "League One",
+   "channels": [
+    "Sky Sports+"
+   ],
+   "source": "skyl1feb"
+  },
+  {
+   "date": "2027-02-20",
+   "uk": "17:30",
+   "home": "Eintracht Frankfurt",
+   "away": "RB Leipzig",
+   "comp": "Bundesliga",
+   "channels": [
+    "Sky Sports"
+   ],
+   "source": "bl22"
+  },
+  {
+   "date": "2027-02-21",
+   "uk": "12:00",
+   "home": "West Ham United",
+   "away": "Millwall",
+   "comp": "Championship",
+   "channels": [
+    "Sky Sports"
+   ],
+   "source": "skychfeb"
+  },
+  {
+   "date": "2027-02-21",
+   "uk": "14:30",
+   "home": "Borussia Mönchengladbach",
+   "away": "FC Köln",
+   "comp": "Bundesliga",
+   "channels": [
+    "Prime Video (pay-per-view)"
+   ],
+   "source": "bl22"
+  },
+  {
+   "date": "2027-02-21",
+   "uk": "16:30",
+   "home": "Hamburger SV",
+   "away": "Hoffenheim",
+   "comp": "Bundesliga",
+   "channels": [
+    "Prime Video (pay-per-view)"
+   ],
+   "source": "bl22"
+  },
+  {
+   "date": "2027-02-21",
+   "uk": "18:30",
+   "home": "Bayer Leverkusen",
+   "away": "Mainz 05",
+   "comp": "Bundesliga",
+   "channels": [
+    "Prime Video (pay-per-view)"
+   ],
+   "source": "bl22"
+  },
+  {
+   "date": "2027-02-26",
+   "uk": "20:00",
+   "home": "Birmingham City",
+   "away": "West Brom",
+   "comp": "Championship",
+   "channels": [
+    "Sky Sports"
+   ],
+   "source": "skychfeb"
+  },
+  {
+   "date": "2027-02-27",
+   "uk": "12:30",
+   "home": "Bristol City",
+   "away": "Charlton Athletic",
+   "comp": "Championship",
+   "channels": [
+    "Sky Sports+"
+   ],
+   "source": "skychfeb"
+  },
+  {
+   "date": "2027-02-27",
+   "uk": "12:30",
+   "home": "Norwich City",
+   "away": "Swansea City",
+   "comp": "Championship",
+   "channels": [
+    "Sky Sports+"
+   ],
+   "source": "skychfeb"
+  },
+  {
+   "date": "2027-02-27",
+   "uk": "12:30",
+   "home": "QPR",
+   "away": "West Ham United",
+   "comp": "Championship",
+   "channels": [
+    "Sky Sports"
+   ],
+   "source": "skychfeb"
+  },
+  {
+   "date": "2027-02-27",
+   "uk": "12:30",
+   "home": "Cambridge United",
+   "away": "Peterborough United",
+   "comp": "League One",
+   "channels": [
+    "Sky Sports+"
+   ],
+   "source": "skyl1feb"
+  },
+  {
+   "date": "2027-02-27",
+   "uk": "12:30",
+   "home": "Oxford United",
+   "away": "Luton Town",
+   "comp": "League One",
+   "channels": [
+    "Sky Sports+"
+   ],
+   "source": "skyl1feb"
+  },
+  {
+   "date": "2027-02-28",
+   "uk": "12:00",
+   "home": "Portsmouth",
+   "away": "Southampton",
+   "comp": "Championship",
+   "channels": [
+    "Sky Sports"
+   ],
+   "source": "skychfeb"
+  },
+  {
+   "date": "2027-03-02",
+   "uk": "19:45",
+   "home": "Bolton Wanderers",
+   "away": "QPR",
+   "comp": "Championship",
+   "channels": [
+    "Sky Sports+"
+   ],
+   "source": "skychmar"
+  },
+  {
+   "date": "2027-03-02",
+   "uk": "19:45",
+   "home": "Burnley",
+   "away": "West Brom",
+   "comp": "Championship",
+   "channels": [
+    "Sky Sports+"
+   ],
+   "source": "skychmar"
+  },
+  {
+   "date": "2027-03-02",
+   "uk": "19:45",
+   "home": "Cardiff City",
+   "away": "Derby County",
+   "comp": "Championship",
+   "channels": [
+    "Sky Sports+"
+   ],
+   "source": "skychmar"
+  },
+  {
+   "date": "2027-03-02",
+   "uk": "19:45",
+   "home": "Charlton Athletic",
+   "away": "West Ham United",
+   "comp": "Championship",
+   "channels": [
+    "Sky Sports+"
+   ],
+   "source": "skychmar"
+  },
+  {
+   "date": "2027-03-02",
+   "uk": "19:45",
+   "home": "Middlesbrough",
+   "away": "Blackburn Rovers",
+   "comp": "Championship",
+   "channels": [
+    "Sky Sports+"
+   ],
+   "source": "skychmar"
+  },
+  {
+   "date": "2027-03-02",
+   "uk": "19:45",
+   "home": "Norwich City",
+   "away": "Millwall",
+   "comp": "Championship",
+   "channels": [
+    "Sky Sports+"
+   ],
+   "source": "skychmar"
+  },
+  {
+   "date": "2027-03-02",
+   "uk": "19:45",
+   "home": "Watford",
+   "away": "Wrexham",
+   "comp": "Championship",
+   "channels": [
+    "Sky Sports+"
+   ],
+   "source": "skychmar"
+  },
+  {
+   "date": "2027-03-02",
+   "uk": "19:45",
+   "home": "Leicester City",
+   "away": "Reading",
+   "comp": "League One",
+   "channels": [
+    "Sky Sports+"
+   ],
+   "source": "skyl1mar"
+  },
+  {
+   "date": "2027-03-02",
+   "uk": "19:45",
+   "home": "MK Dons",
+   "away": "Stockport County",
+   "comp": "League One",
+   "channels": [
+    "Sky Sports+"
+   ],
+   "source": "skyl1mar"
+  },
+  {
+   "date": "2027-03-02",
+   "uk": "20:00",
+   "home": "Bristol City",
+   "away": "Birmingham City",
+   "comp": "Championship",
+   "channels": [
+    "Sky Sports"
+   ],
+   "source": "skychmar"
+  },
+  {
+   "date": "2027-03-03",
+   "uk": "19:45",
+   "home": "Sheffield United",
+   "away": "Swansea City",
+   "comp": "Championship",
+   "channels": [
+    "Sky Sports+"
+   ],
+   "source": "skychmar"
+  },
+  {
+   "date": "2027-03-03",
+   "uk": "19:45",
+   "home": "Stoke City",
+   "away": "Southampton",
+   "comp": "Championship",
+   "channels": [
+    "Sky Sports+"
+   ],
+   "source": "skychmar"
+  },
+  {
+   "date": "2027-03-03",
+   "uk": "19:45",
+   "home": "Wolves",
+   "away": "Preston North End",
+   "comp": "Championship",
+   "channels": [
+    "Sky Sports+"
+   ],
+   "source": "skychmar"
+  },
+  {
+   "date": "2027-03-03",
+   "uk": "20:00",
+   "home": "Portsmouth",
+   "away": "Lincoln City",
+   "comp": "Championship",
+   "channels": [
+    "Sky Sports"
+   ],
+   "source": "skychmar"
   }
  ]
 }

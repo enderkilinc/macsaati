@@ -58,10 +58,10 @@ for b in BIG:
 
 GROUPS = [
   ("Turkish football", ["Süper Lig"]),
-  ("British", ["Premier League","Championship","League One","League Two","FA Cup","Carabao Cup","EFL Trophy","WSL","Scottish Premiership","Scottish League Cup","Scottish Championship"]),
+  ("British", ["Premier League","Championship","League One","League Two","FA Cup","Carabao Cup","EFL Trophy","WSL","Scottish Premiership","Scottish Cup","Scottish League Cup","Scottish Championship"]),
   ("UEFA competitions", ["UEFA Champions League","UEFA Europa League","UEFA Conference League","UEFA Nations League","Women's Champions League"]),
   ("FIFA competitions", ["FIFA World Cup","FIFA World Cup qualifiers","FIFA Club World Cup","FIFA U-17 Women's World Cup"]),
-  ("European leagues", ["La Liga","La Liga 2","Copa del Rey","Serie A","Coppa Italia","Bundesliga","DFB-Pokal","Ligue 1"]),
+  ("European leagues", ["La Liga","La Liga 2","Copa del Rey","Serie A","Coppa Italia","Supercoppa Italiana","Bundesliga","DFB-Pokal","Ligue 1"]),
   ("Rest of the World", ["MLS"]),
 ]
 COMP_ORDER = [c for _, lst in GROUPS for c in lst]
@@ -207,9 +207,10 @@ ORGANISER = [  # competition -> organising body (schema.org "organizer")
     (("Premier League",), "Premier League", "https://www.premierleague.com"),
     (("Championship", "League One", "League Two", "EFL", "Carabao Cup"), "English Football League", "https://www.efl.com"),
     (("FA Cup",), "The Football Association", "https://www.thefa.com"),
+    (("Scottish Cup",), "Scottish FA", "https://www.scottishfa.co.uk"),
     (("Scottish",), "SPFL", "https://spfl.co.uk"),
     (("La Liga",), "LALIGA", "https://www.laliga.com"),
-    (("Serie A",), "Lega Serie A", "https://www.legaseriea.it"),
+    (("Serie A", "Supercoppa"), "Lega Serie A", "https://www.legaseriea.it"),
     (("Bundesliga",), "DFL Deutsche Fußball Liga", "https://www.bundesliga.com"),
     (("Ligue 1",), "Ligue de Football Professionnel", "https://www.ligue1.com"),
     (("MLS",), "Major League Soccer", "https://www.mlssoccer.com"),
