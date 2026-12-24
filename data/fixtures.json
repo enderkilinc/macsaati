@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23",
+ "generated": "2026-12-24",
  "sources": {
   "sky": {
    "name": "Sky Sports – Football on Sky",
@@ -2822,6 +2822,61 @@
     "Sky Sports+"
    ],
    "source": "jmt16oxf"
+  },
+  {
+   "date": "2027-01-12",
+   "uk": "19:00",
+   "home": "Cambridge United",
+   "away": "Wycombe Wanderers",
+   "comp": "EFL Trophy",
+   "channels": [
+    "Sky Sports+"
+   ],
+   "source": "eflt"
+  },
+  {
+   "date": "2027-01-12",
+   "uk": "19:00",
+   "home": "Doncaster Rovers",
+   "away": "Blackpool",
+   "comp": "EFL Trophy",
+   "channels": [
+    "Sky Sports+"
+   ],
+   "source": "eflt"
+  },
+  {
+   "date": "2027-01-12",
+   "uk": "19:00",
+   "home": "Luton Town",
+   "away": "Stevenage",
+   "comp": "EFL Trophy",
+   "channels": [
+    "Sky Sports+"
+   ],
+   "source": "eflt"
+  },
+  {
+   "date": "2027-01-12",
+   "uk": "19:00",
+   "home": "MK Dons",
+   "away": "Leicester City",
+   "comp": "EFL Trophy",
+   "channels": [
+    "Sky Sports+"
+   ],
+   "source": "eflt"
+  },
+  {
+   "date": "2027-01-12",
+   "uk": "19:30",
+   "home": "Bradford City",
+   "away": "Oldham Athletic",
+   "comp": "EFL Trophy",
+   "channels": [
+    "Sky Sports+"
+   ],
+   "source": "eflt"
   },
   {
    "date": "2027-01-12",
