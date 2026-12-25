@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24",
+ "generated": "2026-12-25",
  "sources": {
   "sky": {
    "name": "Sky Sports – Football on Sky",
@@ -412,6 +412,18 @@
   "skyl1apr": {
    "name": "Sky Sports – League One fixtures (Apr 2027)",
    "url": "https://www.skysports.com/league-1-scores-fixtures/2027-04-01"
+  },
+  "mls27": {
+   "name": "MLS – 2027 Sprint Season schedule (every match on Apple TV)",
+   "url": "https://www.mlssoccer.com/news/major-league-soccer-announces-2027-sprint-season-schedule"
+  },
+  "unlqf": {
+   "name": "UEFA – 2026/27 Nations League quarter-final fixture list",
+   "url": "https://editorial.uefa.com/resources/02ab-221dcaa678f9-3cea105ae7bb-1000/unl_2627_-_league_a_ko_stage_fixture_list.pdf"
+  },
+  "unlpo": {
+   "name": "UEFA – 2026/27 Nations League play-off fixture list",
+   "url": "https://editorial.uefa.com/resources/02ab-221dca437fad-ab1f8e7d8276-1000/unl_2627_-_league_ab_and_league_bc_play-offs_fixture_list.pdf"
   }
  },
  "fixtures": [
@@ -2877,17 +2889,6 @@
     "Sky Sports+"
    ],
    "source": "eflt"
-  },
-  {
-   "date": "2027-01-12",
-   "uk": "19:45",
-   "home": "Notts County",
-   "away": "Blackpool",
-   "comp": "League One",
-   "channels": [
-    "Sky Sports+"
-   ],
-   "source": "k43"
   },
   {
    "date": "2027-01-12",
@@ -6445,6 +6446,17 @@
   },
   {
    "date": "2027-02-20",
+   "uk": "01:00",
+   "home": "Inter Miami",
+   "away": "FC Cincinnati",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-02-20",
    "uk": "12:30",
    "home": "Sheffield United",
    "away": "Stoke City",
@@ -6533,6 +6545,105 @@
    "source": "plfeb"
   },
   {
+   "date": "2027-02-20",
+   "uk": "18:00",
+   "home": "Philadelphia Union",
+   "away": "Chicago Fire",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-02-20",
+   "uk": "20:00",
+   "home": "Nashville SC",
+   "away": "New York City FC",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-02-20",
+   "uk": "22:00",
+   "home": "Portland Timbers",
+   "away": "San Jose Earthquakes",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-02-21",
+   "uk": "00:00",
+   "home": "Atlanta United",
+   "away": "Toronto FC",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-02-21",
+   "uk": "00:00",
+   "home": "Orlando City",
+   "away": "New England Revolution",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-02-21",
+   "uk": "00:00",
+   "home": "Vancouver Whitecaps",
+   "away": "Colorado Rapids",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-02-21",
+   "uk": "01:00",
+   "home": "Austin FC",
+   "away": "FC Dallas",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-02-21",
+   "uk": "01:00",
+   "home": "Houston Dynamo",
+   "away": "Sporting Kansas City",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-02-21",
+   "uk": "03:00",
+   "home": "LA Galaxy",
+   "away": "St. Louis CITY SC",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
    "date": "2027-02-21",
    "uk": "12:00",
    "home": "West Ham United",
@@ -6589,6 +6700,17 @@
   },
   {
    "date": "2027-02-21",
+   "uk": "18:00",
+   "home": "D.C. United",
+   "away": "Red Bull New York",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-02-21",
    "uk": "18:30",
    "home": "Bayer Leverkusen",
    "away": "Mainz 05",
@@ -6597,6 +6719,39 @@
     "Prime Video (pay-per-view)"
    ],
    "source": "bl22"
+  },
+  {
+   "date": "2027-02-21",
+   "uk": "20:00",
+   "home": "Charlotte FC",
+   "away": "CF Montréal",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-02-21",
+   "uk": "22:00",
+   "home": "Seattle Sounders",
+   "away": "Real Salt Lake",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-02-22",
+   "uk": "00:00",
+   "home": "Los Angeles FC",
+   "away": "San Diego FC",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
   },
   {
    "date": "2027-02-22",
@@ -6710,6 +6865,149 @@
    "source": "plfeb"
   },
   {
+   "date": "2027-02-27",
+   "uk": "18:00",
+   "home": "Columbus Crew",
+   "away": "Philadelphia Union",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-02-27",
+   "uk": "19:00",
+   "home": "New England Revolution",
+   "away": "D.C. United",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-02-27",
+   "uk": "19:00",
+   "home": "Red Bull New York",
+   "away": "Nashville SC",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-02-27",
+   "uk": "20:00",
+   "home": "FC Cincinnati",
+   "away": "New York City FC",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-02-27",
+   "uk": "20:00",
+   "home": "Toronto FC",
+   "away": "CF Montréal",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-02-27",
+   "uk": "20:00",
+   "home": "Chicago Fire",
+   "away": "Orlando City",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-02-27",
+   "uk": "21:00",
+   "home": "Sporting Kansas City",
+   "away": "Vancouver Whitecaps",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-02-27",
+   "uk": "21:00",
+   "home": "St. Louis CITY SC",
+   "away": "Austin FC",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-02-27",
+   "uk": "21:00",
+   "home": "Colorado Rapids",
+   "away": "LA Galaxy",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-02-27",
+   "uk": "23:00",
+   "home": "Atlanta United",
+   "away": "Inter Miami",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-02-28",
+   "uk": "01:00",
+   "home": "FC Dallas",
+   "away": "Portland Timbers",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-02-28",
+   "uk": "01:00",
+   "home": "San Jose Earthquakes",
+   "away": "Houston Dynamo",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-02-28",
+   "uk": "03:00",
+   "home": "San Diego FC",
+   "away": "Real Salt Lake",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
    "date": "2027-02-28",
    "uk": "12:00",
    "home": "Portsmouth",
@@ -6743,6 +7041,17 @@
    "source": "plfeb"
   },
   {
+   "date": "2027-02-28",
+   "uk": "20:00",
+   "home": "Minnesota United",
+   "away": "Seattle Sounders",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
    "date": "2027-03-02",
    "uk": "19:45",
    "home": "Bolton Wanderers",
@@ -6897,6 +7206,413 @@
    "source": "skychmar"
   },
   {
+   "date": "2027-03-04",
+   "uk": "00:00",
+   "home": "Charlotte FC",
+   "away": "FC Cincinnati",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-03-04",
+   "uk": "00:00",
+   "home": "D.C. United",
+   "away": "Chicago Fire",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-03-04",
+   "uk": "00:00",
+   "home": "New York City FC",
+   "away": "Inter Miami",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-03-04",
+   "uk": "00:00",
+   "home": "Orlando City",
+   "away": "Toronto FC",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-03-04",
+   "uk": "01:00",
+   "home": "Austin FC",
+   "away": "Colorado Rapids",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-03-04",
+   "uk": "01:00",
+   "home": "FC Dallas",
+   "away": "LA Galaxy",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-03-04",
+   "uk": "01:00",
+   "home": "Houston Dynamo",
+   "away": "Vancouver Whitecaps",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-03-04",
+   "uk": "01:00",
+   "home": "Nashville SC",
+   "away": "New England Revolution",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-03-04",
+   "uk": "03:00",
+   "home": "Portland Timbers",
+   "away": "St. Louis CITY SC",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-03-06",
+   "uk": "19:00",
+   "home": "New England Revolution",
+   "away": "Charlotte FC",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-03-06",
+   "uk": "20:00",
+   "home": "New York City FC",
+   "away": "Philadelphia Union",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-03-06",
+   "uk": "20:00",
+   "home": "Toronto FC",
+   "away": "Columbus Crew",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-03-06",
+   "uk": "21:00",
+   "home": "FC Cincinnati",
+   "away": "Orlando City",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-03-06",
+   "uk": "21:00",
+   "home": "Colorado Rapids",
+   "away": "Real Salt Lake",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-03-06",
+   "uk": "23:00",
+   "home": "Inter Miami",
+   "away": "Nashville SC",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-03-07",
+   "uk": "01:00",
+   "home": "Austin FC",
+   "away": "Seattle Sounders",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-03-07",
+   "uk": "01:00",
+   "home": "Sporting Kansas City",
+   "away": "Minnesota United",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-03-07",
+   "uk": "01:00",
+   "home": "St. Louis CITY SC",
+   "away": "Houston Dynamo",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-03-07",
+   "uk": "03:00",
+   "home": "Los Angeles FC",
+   "away": "Vancouver Whitecaps",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-03-07",
+   "uk": "03:00",
+   "home": "LA Galaxy",
+   "away": "San Jose Earthquakes",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-03-07",
+   "uk": "03:00",
+   "home": "San Diego FC",
+   "away": "FC Dallas",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-03-07",
+   "uk": "19:00",
+   "home": "Red Bull New York",
+   "away": "Atlanta United",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-03-11",
+   "uk": "03:00",
+   "home": "Seattle Sounders",
+   "away": "San Diego FC",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-03-13",
+   "uk": "18:00",
+   "home": "Minnesota United",
+   "away": "Los Angeles FC",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-03-13",
+   "uk": "20:00",
+   "home": "Charlotte FC",
+   "away": "Chicago Fire",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-03-13",
+   "uk": "20:00",
+   "home": "Orlando City",
+   "away": "Columbus Crew",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-03-13",
+   "uk": "20:00",
+   "home": "Houston Dynamo",
+   "away": "LA Galaxy",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-03-13",
+   "uk": "22:00",
+   "home": "Philadelphia Union",
+   "away": "New England Revolution",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-03-14",
+   "uk": "00:00",
+   "home": "Inter Miami",
+   "away": "Red Bull New York",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-03-14",
+   "uk": "00:00",
+   "home": "D.C. United",
+   "away": "FC Cincinnati",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-03-14",
+   "uk": "00:00",
+   "home": "New York City FC",
+   "away": "Toronto FC",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-03-14",
+   "uk": "00:00",
+   "home": "Seattle Sounders",
+   "away": "Sporting Kansas City",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-03-14",
+   "uk": "01:00",
+   "home": "FC Dallas",
+   "away": "Colorado Rapids",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-03-14",
+   "uk": "01:00",
+   "home": "Nashville SC",
+   "away": "Atlanta United",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-03-14",
+   "uk": "02:00",
+   "home": "Vancouver Whitecaps",
+   "away": "San Diego FC",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-03-14",
+   "uk": "03:00",
+   "home": "Portland Timbers",
+   "away": "Austin FC",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-03-14",
+   "uk": "03:00",
+   "home": "San Jose Earthquakes",
+   "away": "Real Salt Lake",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
    "date": "2027-03-16",
    "uk": "19:45",
    "home": "Derby County",
@@ -7027,6 +7743,270 @@
     "Sky Sports+"
    ],
    "source": "skychmar"
+  },
+  {
+   "date": "2027-03-17",
+   "uk": "23:00",
+   "home": "Columbus Crew",
+   "away": "Atlanta United",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-03-17",
+   "uk": "23:00",
+   "home": "Philadelphia Union",
+   "away": "CF Montréal",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-03-18",
+   "uk": "02:00",
+   "home": "Los Angeles FC",
+   "away": "Sporting Kansas City",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-03-18",
+   "uk": "02:00",
+   "home": "San Jose Earthquakes",
+   "away": "Minnesota United",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-03-20",
+   "uk": "17:00",
+   "home": "Toronto FC",
+   "away": "Philadelphia Union",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-03-20",
+   "uk": "19:00",
+   "home": "Chicago Fire",
+   "away": "Inter Miami",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-03-20",
+   "uk": "21:00",
+   "home": "St. Louis CITY SC",
+   "away": "Los Angeles FC",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-03-20",
+   "uk": "23:00",
+   "home": "Atlanta United",
+   "away": "Charlotte FC",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-03-20",
+   "uk": "23:00",
+   "home": "FC Cincinnati",
+   "away": "Nashville SC",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-03-20",
+   "uk": "23:00",
+   "home": "Columbus Crew",
+   "away": "D.C. United",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-03-20",
+   "uk": "23:00",
+   "home": "Red Bull New York",
+   "away": "Orlando City",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-03-21",
+   "uk": "00:00",
+   "home": "Sporting Kansas City",
+   "away": "San Jose Earthquakes",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-03-21",
+   "uk": "00:00",
+   "home": "Colorado Rapids",
+   "away": "Minnesota United",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-03-21",
+   "uk": "01:00",
+   "home": "Real Salt Lake",
+   "away": "FC Dallas",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-03-21",
+   "uk": "02:00",
+   "home": "LA Galaxy",
+   "away": "Portland Timbers",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-03-21",
+   "uk": "02:00",
+   "home": "San Diego FC",
+   "away": "Austin FC",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-03-21",
+   "uk": "02:00",
+   "home": "Vancouver Whitecaps",
+   "away": "Seattle Sounders",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-03-21",
+   "uk": "20:00",
+   "home": "New England Revolution",
+   "away": "CF Montréal",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-03-25",
+   "uk": "17:00",
+   "home": "Cyprus",
+   "away": "North Macedonia",
+   "comp": "UEFA Nations League",
+   "channels": [
+    "Prime Video"
+   ],
+   "source": "unlpo"
+  },
+  {
+   "date": "2027-03-25",
+   "uk": "19:45",
+   "home": "Belgium",
+   "away": "Germany",
+   "comp": "UEFA Nations League",
+   "channels": [
+    "Prime Video"
+   ],
+   "source": "unlqf"
+  },
+  {
+   "date": "2027-03-25",
+   "uk": "19:45",
+   "home": "Spain",
+   "away": "France",
+   "comp": "UEFA Nations League",
+   "channels": [
+    "Prime Video"
+   ],
+   "source": "unlqf"
+  },
+  {
+   "date": "2027-03-25",
+   "uk": "19:45",
+   "home": "Bosnia and Herzegovina",
+   "away": "Denmark",
+   "comp": "UEFA Nations League",
+   "channels": [
+    "Prime Video"
+   ],
+   "source": "unlpo"
+  },
+  {
+   "date": "2027-03-25",
+   "uk": "19:45",
+   "home": "Hungary",
+   "away": "Serbia",
+   "comp": "UEFA Nations League",
+   "channels": [
+    "Prime Video"
+   ],
+   "source": "unlpo"
+  },
+  {
+   "date": "2027-03-25",
+   "uk": "19:45",
+   "home": "Belarus",
+   "away": "Israel",
+   "comp": "UEFA Nations League",
+   "channels": [
+    "Prime Video"
+   ],
+   "source": "unlpo"
   },
   {
    "date": "2027-03-26",
@@ -7161,6 +8141,292 @@
    "source": "skyl1mar"
   },
   {
+   "date": "2027-03-27",
+   "uk": "14:00",
+   "home": "Faroe Islands",
+   "away": "Georgia",
+   "comp": "UEFA Nations League",
+   "channels": [
+    "Prime Video"
+   ],
+   "source": "unlpo"
+  },
+  {
+   "date": "2027-03-27",
+   "uk": "17:00",
+   "home": "Norway",
+   "away": "England",
+   "comp": "UEFA Nations League",
+   "channels": [
+    "ITV1"
+   ],
+   "source": "unlqf"
+  },
+  {
+   "date": "2027-03-27",
+   "uk": "17:00",
+   "home": "Estonia",
+   "away": "Romania",
+   "comp": "UEFA Nations League",
+   "channels": [
+    "Prime Video"
+   ],
+   "source": "unlpo"
+  },
+  {
+   "date": "2027-03-27",
+   "uk": "19:00",
+   "home": "Sporting Kansas City",
+   "away": "LA Galaxy",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-03-27",
+   "uk": "19:00",
+   "home": "Minnesota United",
+   "away": "San Diego FC",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-03-27",
+   "uk": "19:45",
+   "home": "Netherlands",
+   "away": "Portugal",
+   "comp": "UEFA Nations League",
+   "channels": [
+    "Prime Video"
+   ],
+   "source": "unlqf"
+  },
+  {
+   "date": "2027-03-27",
+   "uk": "19:45",
+   "home": "Republic of Ireland",
+   "away": "Croatia",
+   "comp": "UEFA Nations League",
+   "channels": [
+    "Prime Video"
+   ],
+   "source": "unlpo"
+  },
+  {
+   "date": "2027-03-27",
+   "uk": "19:45",
+   "home": "Slovenia",
+   "away": "Wales",
+   "comp": "UEFA Nations League",
+   "channels": [
+    "S4C"
+   ],
+   "source": "unlpo"
+  },
+  {
+   "date": "2027-03-27",
+   "uk": "21:00",
+   "home": "New England Revolution",
+   "away": "Inter Miami",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-03-27",
+   "uk": "23:00",
+   "home": "Columbus Crew",
+   "away": "CF Montréal",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-03-27",
+   "uk": "23:00",
+   "home": "New York City FC",
+   "away": "D.C. United",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-03-27",
+   "uk": "23:00",
+   "home": "Red Bull New York",
+   "away": "FC Cincinnati",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-03-27",
+   "uk": "23:00",
+   "home": "Orlando City",
+   "away": "Nashville SC",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-03-27",
+   "uk": "23:00",
+   "home": "Philadelphia Union",
+   "away": "Charlotte FC",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-03-28",
+   "uk": "00:00",
+   "home": "Austin FC",
+   "away": "Los Angeles FC",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-03-28",
+   "uk": "00:00",
+   "home": "Chicago Fire",
+   "away": "Atlanta United",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-03-28",
+   "uk": "00:00",
+   "home": "FC Dallas",
+   "away": "Vancouver Whitecaps",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-03-28",
+   "uk": "00:00",
+   "home": "Colorado Rapids",
+   "away": "Seattle Sounders",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-03-28",
+   "uk": "02:00",
+   "home": "Real Salt Lake",
+   "away": "St. Louis CITY SC",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-03-28",
+   "uk": "03:00",
+   "home": "Portland Timbers",
+   "away": "Houston Dynamo",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-03-28",
+   "uk": "14:00",
+   "home": "North Macedonia",
+   "away": "Cyprus",
+   "comp": "UEFA Nations League",
+   "channels": [
+    "Prime Video"
+   ],
+   "source": "unlpo"
+  },
+  {
+   "date": "2027-03-28",
+   "uk": "17:00",
+   "home": "Serbia",
+   "away": "Hungary",
+   "comp": "UEFA Nations League",
+   "channels": [
+    "Prime Video"
+   ],
+   "source": "unlpo"
+  },
+  {
+   "date": "2027-03-28",
+   "uk": "19:45",
+   "home": "France",
+   "away": "Spain",
+   "comp": "UEFA Nations League",
+   "channels": [
+    "Prime Video"
+   ],
+   "source": "unlqf"
+  },
+  {
+   "date": "2027-03-28",
+   "uk": "19:45",
+   "home": "Germany",
+   "away": "Belgium",
+   "comp": "UEFA Nations League",
+   "channels": [
+    "Prime Video"
+   ],
+   "source": "unlqf"
+  },
+  {
+   "date": "2027-03-28",
+   "uk": "19:45",
+   "home": "Denmark",
+   "away": "Bosnia and Herzegovina",
+   "comp": "UEFA Nations League",
+   "channels": [
+    "Prime Video"
+   ],
+   "source": "unlpo"
+  },
+  {
+   "date": "2027-03-28",
+   "uk": "19:45",
+   "home": "Israel",
+   "away": "Belarus",
+   "comp": "UEFA Nations League",
+   "channels": [
+    "Prime Video"
+   ],
+   "source": "unlpo"
+  },
+  {
    "date": "2027-03-29",
    "uk": "15:00",
    "home": "AFC Wimbledon",
@@ -7291,6 +8557,171 @@
     "Sky Sports+"
    ],
    "source": "skyl1mar"
+  },
+  {
+   "date": "2027-03-30",
+   "uk": "17:00",
+   "home": "Georgia",
+   "away": "Faroe Islands",
+   "comp": "UEFA Nations League",
+   "channels": [
+    "Prime Video"
+   ],
+   "source": "unlpo"
+  },
+  {
+   "date": "2027-03-30",
+   "uk": "19:45",
+   "home": "England",
+   "away": "Norway",
+   "comp": "UEFA Nations League",
+   "channels": [
+    "ITV1"
+   ],
+   "source": "unlqf"
+  },
+  {
+   "date": "2027-03-30",
+   "uk": "19:45",
+   "home": "Portugal",
+   "away": "Netherlands",
+   "comp": "UEFA Nations League",
+   "channels": [
+    "Prime Video"
+   ],
+   "source": "unlqf"
+  },
+  {
+   "date": "2027-03-30",
+   "uk": "19:45",
+   "home": "Croatia",
+   "away": "Republic of Ireland",
+   "comp": "UEFA Nations League",
+   "channels": [
+    "Prime Video"
+   ],
+   "source": "unlpo"
+  },
+  {
+   "date": "2027-03-30",
+   "uk": "19:45",
+   "home": "Wales",
+   "away": "Slovenia",
+   "comp": "UEFA Nations League",
+   "channels": [
+    "S4C"
+   ],
+   "source": "unlpo"
+  },
+  {
+   "date": "2027-03-30",
+   "uk": "19:45",
+   "home": "Romania",
+   "away": "Estonia",
+   "comp": "UEFA Nations League",
+   "channels": [
+    "Prime Video"
+   ],
+   "source": "unlpo"
+  },
+  {
+   "date": "2027-04-01",
+   "uk": "00:00",
+   "home": "Atlanta United",
+   "away": "New York City FC",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-04-01",
+   "uk": "01:00",
+   "home": "Inter Miami",
+   "away": "D.C. United",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-04-04",
+   "uk": "01:00",
+   "home": "Houston Dynamo",
+   "away": "Austin FC",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-04-04",
+   "uk": "01:00",
+   "home": "Sporting Kansas City",
+   "away": "St. Louis CITY SC",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-04-04",
+   "uk": "01:00",
+   "home": "Nashville SC",
+   "away": "Toronto FC",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-04-04",
+   "uk": "03:00",
+   "home": "Seattle Sounders",
+   "away": "Portland Timbers",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-04-04",
+   "uk": "03:00",
+   "home": "Los Angeles FC",
+   "away": "FC Dallas",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-04-04",
+   "uk": "03:00",
+   "home": "LA Galaxy",
+   "away": "Minnesota United",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-04-04",
+   "uk": "03:00",
+   "home": "San Jose Earthquakes",
+   "away": "Colorado Rapids",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
   },
   {
    "date": "2027-04-06",
@@ -7425,6 +8856,259 @@
    "source": "skychapr"
   },
   {
+   "date": "2027-04-08",
+   "uk": "00:00",
+   "home": "FC Cincinnati",
+   "away": "Chicago Fire",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-04-08",
+   "uk": "00:00",
+   "home": "Red Bull New York",
+   "away": "CF Montréal",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-04-08",
+   "uk": "00:00",
+   "home": "Orlando City",
+   "away": "Philadelphia Union",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-04-08",
+   "uk": "00:00",
+   "home": "Toronto FC",
+   "away": "Charlotte FC",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-04-08",
+   "uk": "01:00",
+   "home": "Austin FC",
+   "away": "San Jose Earthquakes",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-04-08",
+   "uk": "01:00",
+   "home": "Minnesota United",
+   "away": "Portland Timbers",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-04-08",
+   "uk": "02:00",
+   "home": "San Diego FC",
+   "away": "Sporting Kansas City",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-04-08",
+   "uk": "02:00",
+   "home": "Colorado Rapids",
+   "away": "Houston Dynamo",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-04-08",
+   "uk": "02:00",
+   "home": "Real Salt Lake",
+   "away": "LA Galaxy",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-04-08",
+   "uk": "03:00",
+   "home": "Seattle Sounders",
+   "away": "Los Angeles FC",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-04-10",
+   "uk": "20:00",
+   "home": "CF Montréal",
+   "away": "New York City FC",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-04-10",
+   "uk": "20:00",
+   "home": "Toronto FC",
+   "away": "Red Bull New York",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-04-10",
+   "uk": "22:00",
+   "home": "Minnesota United",
+   "away": "St. Louis CITY SC",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-04-11",
+   "uk": "00:00",
+   "home": "Atlanta United",
+   "away": "Orlando City",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-04-11",
+   "uk": "00:00",
+   "home": "FC Cincinnati",
+   "away": "New England Revolution",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-04-11",
+   "uk": "00:00",
+   "home": "D.C. United",
+   "away": "Philadelphia Union",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-04-11",
+   "uk": "00:00",
+   "home": "Inter Miami",
+   "away": "Charlotte FC",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-04-11",
+   "uk": "01:00",
+   "home": "Chicago Fire",
+   "away": "Columbus Crew",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-04-11",
+   "uk": "01:00",
+   "home": "FC Dallas",
+   "away": "San Jose Earthquakes",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-04-11",
+   "uk": "01:00",
+   "home": "Houston Dynamo",
+   "away": "Seattle Sounders",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-04-11",
+   "uk": "02:00",
+   "home": "Real Salt Lake",
+   "away": "Sporting Kansas City",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-04-11",
+   "uk": "03:00",
+   "home": "LA Galaxy",
+   "away": "Los Angeles FC",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-04-11",
+   "uk": "03:00",
+   "home": "Vancouver Whitecaps",
+   "away": "Austin FC",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
    "date": "2027-04-13",
    "uk": "19:45",
    "home": "AFC Wimbledon",
@@ -7555,6 +9239,160 @@
     "Sky Sports+"
    ],
    "source": "skyl1apr"
+  },
+  {
+   "date": "2027-04-17",
+   "uk": "20:00",
+   "home": "Atlanta United",
+   "away": "FC Cincinnati",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-04-17",
+   "uk": "20:00",
+   "home": "CF Montréal",
+   "away": "Chicago Fire",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-04-17",
+   "uk": "22:00",
+   "home": "Orlando City",
+   "away": "Inter Miami",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-04-18",
+   "uk": "00:00",
+   "home": "Columbus Crew",
+   "away": "Red Bull New York",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-04-18",
+   "uk": "00:00",
+   "home": "Charlotte FC",
+   "away": "Nashville SC",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-04-18",
+   "uk": "00:00",
+   "home": "D.C. United",
+   "away": "Toronto FC",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-04-18",
+   "uk": "00:00",
+   "home": "New England Revolution",
+   "away": "New York City FC",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-04-18",
+   "uk": "01:00",
+   "home": "Austin FC",
+   "away": "Sporting Kansas City",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-04-18",
+   "uk": "01:00",
+   "home": "St. Louis CITY SC",
+   "away": "Colorado Rapids",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-04-18",
+   "uk": "01:00",
+   "home": "Seattle Sounders",
+   "away": "FC Dallas",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-04-18",
+   "uk": "02:00",
+   "home": "Real Salt Lake",
+   "away": "Minnesota United",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-04-18",
+   "uk": "03:00",
+   "home": "Portland Timbers",
+   "away": "Vancouver Whitecaps",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-04-18",
+   "uk": "03:00",
+   "home": "San Jose Earthquakes",
+   "away": "San Diego FC",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-04-19",
+   "uk": "02:00",
+   "home": "Los Angeles FC",
+   "away": "Houston Dynamo",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
   },
   {
    "date": "2027-04-20",
@@ -7689,6 +9527,314 @@
    "source": "skychapr"
   },
   {
+   "date": "2027-04-22",
+   "uk": "00:00",
+   "home": "FC Cincinnati",
+   "away": "Toronto FC",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-04-22",
+   "uk": "00:00",
+   "home": "Columbus Crew",
+   "away": "Inter Miami",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-04-22",
+   "uk": "00:00",
+   "home": "Charlotte FC",
+   "away": "D.C. United",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-04-22",
+   "uk": "00:00",
+   "home": "CF Montréal",
+   "away": "Nashville SC",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-04-22",
+   "uk": "00:00",
+   "home": "New England Revolution",
+   "away": "Atlanta United",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-04-22",
+   "uk": "00:00",
+   "home": "Philadelphia Union",
+   "away": "Red Bull New York",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-04-22",
+   "uk": "01:00",
+   "home": "Chicago Fire",
+   "away": "New York City FC",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-04-22",
+   "uk": "01:00",
+   "home": "Houston Dynamo",
+   "away": "San Diego FC",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-04-22",
+   "uk": "01:00",
+   "home": "Sporting Kansas City",
+   "away": "FC Dallas",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-04-22",
+   "uk": "01:00",
+   "home": "St. Louis CITY SC",
+   "away": "San Jose Earthquakes",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-04-22",
+   "uk": "03:00",
+   "home": "Los Angeles FC",
+   "away": "Real Salt Lake",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-04-22",
+   "uk": "03:00",
+   "home": "LA Galaxy",
+   "away": "Seattle Sounders",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-04-22",
+   "uk": "03:00",
+   "home": "Portland Timbers",
+   "away": "Colorado Rapids",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-04-22",
+   "uk": "03:00",
+   "home": "Vancouver Whitecaps",
+   "away": "Minnesota United",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-04-24",
+   "uk": "20:00",
+   "home": "CF Montréal",
+   "away": "Orlando City",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-04-24",
+   "uk": "20:00",
+   "home": "Toronto FC",
+   "away": "New England Revolution",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-04-24",
+   "uk": "22:00",
+   "home": "FC Cincinnati",
+   "away": "Columbus Crew",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-04-25",
+   "uk": "00:00",
+   "home": "Inter Miami",
+   "away": "Philadelphia Union",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-04-25",
+   "uk": "00:00",
+   "home": "New York City FC",
+   "away": "Charlotte FC",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-04-25",
+   "uk": "00:00",
+   "home": "Red Bull New York",
+   "away": "Chicago Fire",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-04-25",
+   "uk": "01:00",
+   "home": "FC Dallas",
+   "away": "Houston Dynamo",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-04-25",
+   "uk": "01:00",
+   "home": "Minnesota United",
+   "away": "Austin FC",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-04-25",
+   "uk": "01:00",
+   "home": "Nashville SC",
+   "away": "D.C. United",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-04-25",
+   "uk": "02:00",
+   "home": "Colorado Rapids",
+   "away": "Sporting Kansas City",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-04-25",
+   "uk": "02:00",
+   "home": "Real Salt Lake",
+   "away": "Portland Timbers",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-04-25",
+   "uk": "03:00",
+   "home": "San Diego FC",
+   "away": "St. Louis CITY SC",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-04-25",
+   "uk": "03:00",
+   "home": "San Jose Earthquakes",
+   "away": "Los Angeles FC",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-04-25",
+   "uk": "03:00",
+   "home": "Vancouver Whitecaps",
+   "away": "LA Galaxy",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
    "date": "2027-04-27",
    "uk": "19:45",
    "home": "Bradford City",
@@ -7819,6 +9965,314 @@
     "Sky Sports+"
    ],
    "source": "skyl1apr"
+  },
+  {
+   "date": "2027-05-01",
+   "uk": "20:00",
+   "home": "D.C. United",
+   "away": "Atlanta United",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-05-01",
+   "uk": "22:00",
+   "home": "Columbus Crew",
+   "away": "Charlotte FC",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-05-01",
+   "uk": "22:00",
+   "home": "Seattle Sounders",
+   "away": "San Jose Earthquakes",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-05-02",
+   "uk": "00:00",
+   "home": "Red Bull New York",
+   "away": "New England Revolution",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-05-02",
+   "uk": "00:00",
+   "home": "Orlando City",
+   "away": "New York City FC",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-05-02",
+   "uk": "00:00",
+   "home": "Philadelphia Union",
+   "away": "Nashville SC",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-05-02",
+   "uk": "01:00",
+   "home": "Inter Miami",
+   "away": "CF Montréal",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-05-02",
+   "uk": "01:00",
+   "home": "Austin FC",
+   "away": "Real Salt Lake",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-05-02",
+   "uk": "01:00",
+   "home": "Chicago Fire",
+   "away": "Toronto FC",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-05-02",
+   "uk": "01:00",
+   "home": "FC Dallas",
+   "away": "St. Louis CITY SC",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-05-02",
+   "uk": "01:00",
+   "home": "Houston Dynamo",
+   "away": "Minnesota United",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-05-02",
+   "uk": "01:00",
+   "home": "Sporting Kansas City",
+   "away": "Portland Timbers",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-05-02",
+   "uk": "03:00",
+   "home": "Los Angeles FC",
+   "away": "Colorado Rapids",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-05-02",
+   "uk": "03:00",
+   "home": "San Diego FC",
+   "away": "LA Galaxy",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-05-08",
+   "uk": "22:00",
+   "home": "Atlanta United",
+   "away": "Philadelphia Union",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-05-08",
+   "uk": "22:00",
+   "home": "Charlotte FC",
+   "away": "Orlando City",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-05-08",
+   "uk": "22:00",
+   "home": "CF Montréal",
+   "away": "FC Cincinnati",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-05-08",
+   "uk": "22:00",
+   "home": "New England Revolution",
+   "away": "Columbus Crew",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-05-08",
+   "uk": "22:00",
+   "home": "Nashville SC",
+   "away": "Chicago Fire",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-05-08",
+   "uk": "22:00",
+   "home": "New York City FC",
+   "away": "Red Bull New York",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-05-08",
+   "uk": "22:00",
+   "home": "Toronto FC",
+   "away": "Inter Miami",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-05-09",
+   "uk": "01:00",
+   "home": "Colorado Rapids",
+   "away": "San Diego FC",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-05-09",
+   "uk": "01:00",
+   "home": "LA Galaxy",
+   "away": "Austin FC",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-05-09",
+   "uk": "01:00",
+   "home": "Minnesota United",
+   "away": "FC Dallas",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-05-09",
+   "uk": "01:00",
+   "home": "Portland Timbers",
+   "away": "Los Angeles FC",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-05-09",
+   "uk": "01:00",
+   "home": "Real Salt Lake",
+   "away": "Houston Dynamo",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-05-09",
+   "uk": "01:00",
+   "home": "San Jose Earthquakes",
+   "away": "Vancouver Whitecaps",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
+  },
+  {
+   "date": "2027-05-09",
+   "uk": "01:00",
+   "home": "St. Louis CITY SC",
+   "away": "Seattle Sounders",
+   "comp": "MLS",
+   "channels": [
+    "Apple TV"
+   ],
+   "source": "mls27"
   }
  ]
 }
