@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25",
+ "generated": "2026-12-26",
  "sources": {
   "sky": {
    "name": "Sky Sports – Football on Sky",
@@ -933,7 +933,7 @@
    "away": "Leeds United",
    "comp": "Premier League",
    "channels": [
-    "Sky Sports"
+    "Sky Sports+"
    ],
    "source": "plfest"
   },
@@ -1263,7 +1263,7 @@
    "away": "Nottingham Forest",
    "comp": "Premier League",
    "channels": [
-    "Sky Sports"
+    "Sky Sports+"
    ],
    "source": "plfest"
   },
